@@ -1,0 +1,872 @@
+{
+  "recognition": [
+    {
+      "q": "Qual símbolo representa uma africada pós-alveolar surda?",
+      "options": [
+        "[t͡ʃ]",
+        "[ʒ]",
+        "[ɾ]",
+        "[ʎ]"
+      ],
+      "correct": 0,
+      "why": "[t͡ʃ] reúne fechamento alveolar e soltura fricativa pós-alveolar; ocorre em muitas realizações de “tia”.",
+      "ipa": "[t͡ʃ]",
+      "word": "tia"
+    },
+    {
+      "q": "Qual é o tepe alveolar, frequente em “caro”?",
+      "options": [
+        "[ɾ]",
+        "[ʁ]",
+        "[ɻ]",
+        "[r]"
+      ],
+      "correct": 0,
+      "why": "O tepe [ɾ] envolve um contato muito breve da ponta da língua com a região alveolar.",
+      "ipa": "[ɾ]",
+      "word": "caro"
+    },
+    {
+      "q": "Qual símbolo indica uma nasal palatal sonora?",
+      "options": [
+        "[n]",
+        "[ŋ]",
+        "[ɲ]",
+        "[m]"
+      ],
+      "correct": 2,
+      "why": "[ɲ] é uma nasal palatal, tradicionalmente associada à grafia ⟨nh⟩.",
+      "ipa": "[ɲ]",
+      "word": "ninho"
+    },
+    {
+      "q": "Qual símbolo indica uma lateral palatal sonora?",
+      "options": [
+        "[l]",
+        "[ɾ]",
+        "[ʎ]",
+        "[ɫ]"
+      ],
+      "correct": 2,
+      "why": "[ʎ] é uma lateral palatal, como em uma realização de “palha”.",
+      "ipa": "[ʎ]",
+      "word": "palha"
+    },
+    {
+      "q": "Qual vogal é média-baixa anterior não arredondada?",
+      "options": [
+        "[e]",
+        "[ɔ]",
+        "[ɛ]",
+        "[o]"
+      ],
+      "correct": 2,
+      "why": "[ɛ] é a qualidade tônica presente em “pé”; contrasta com [e].",
+      "ipa": "[ɛ]",
+      "word": "pé"
+    },
+    {
+      "q": "Qual vogal é média-baixa posterior arredondada?",
+      "options": [
+        "[ɔ]",
+        "[o]",
+        "[ɛ]",
+        "[ɐ]"
+      ],
+      "correct": 0,
+      "why": "[ɔ] é a vogal tônica de “avó” e “pó” em transcrições de referência.",
+      "ipa": "[ɔ]",
+      "word": "avó"
+    },
+    {
+      "q": "Qual vogal é média-alta anterior não arredondada?",
+      "options": [
+        "[ɛ]",
+        "[e]",
+        "[o]",
+        "[i]"
+      ],
+      "correct": 1,
+      "why": "[e] é média-alta anterior; [ɛ] é mais aberta.",
+      "ipa": "[e]",
+      "word": "vê"
+    },
+    {
+      "q": "Qual símbolo marca nasalização vocálica?",
+      "options": [
+        "[aː]",
+        "[ã]",
+        "[ḁ]",
+        "[aʰ]"
+      ],
+      "correct": 1,
+      "why": "O til sobre a vogal, como em [ã], sinaliza nasalização.",
+      "ipa": "[ã]",
+      "word": "canto"
+    },
+    {
+      "q": "Qual símbolo representa aproximante palatal não silábica?",
+      "options": [
+        "[w]",
+        "[ɲ]",
+        "[j]",
+        "[ʎ]"
+      ],
+      "correct": 2,
+      "why": "[j] corresponde ao segundo elemento em uma transcrição de “pai”: [paj].",
+      "ipa": "[j]",
+      "word": "pai"
+    },
+    {
+      "q": "Qual símbolo representa uma aproximante labiovelar não silábica?",
+      "options": [
+        "[w]",
+        "[ɾ]",
+        "[ʃ]",
+        "[j]"
+      ],
+      "correct": 0,
+      "why": "[w] pode representar a semivogal em “mau”: [maw].",
+      "ipa": "[w]",
+      "word": "mau"
+    },
+    {
+      "q": "Qual símbolo representa uma aproximante retroflexa?",
+      "options": [
+        "[x]",
+        "[ɻ]",
+        "[h]",
+        "[ɾ]"
+      ],
+      "correct": 1,
+      "why": "[ɻ] é uma realização rótica retroflexa possível em coda, como em “porta”.",
+      "ipa": "[ɻ]",
+      "word": "porta"
+    },
+    {
+      "q": "Qual símbolo representa uma fricativa glotal surda?",
+      "options": [
+        "[ʁ]",
+        "[χ]",
+        "[x]",
+        "[h]"
+      ],
+      "correct": 3,
+      "why": "[h] representa fricação glotal surda e ocorre em algumas realizações de R.",
+      "ipa": "[h]",
+      "word": "carro"
+    },
+    {
+      "q": "Qual símbolo representa uma fricativa pós-alveolar sonora?",
+      "options": [
+        "[ʒ]",
+        "[z]",
+        "[ʃ]",
+        "[d͡ʒ]"
+      ],
+      "correct": 0,
+      "why": "[ʒ] corresponde, por exemplo, à consoante inicial de “jato”.",
+      "ipa": "[ʒ]",
+      "word": "jato"
+    },
+    {
+      "q": "Qual símbolo representa uma fricativa pós-alveolar surda?",
+      "options": [
+        "[s]",
+        "[ʃ]",
+        "[z]",
+        "[ʒ]"
+      ],
+      "correct": 1,
+      "why": "[ʃ] representa, por exemplo, o som inicial de “chá”.",
+      "ipa": "[ʃ]",
+      "word": "chá"
+    },
+    {
+      "q": "Qual símbolo representa a lateral velarizada?",
+      "options": [
+        "[ɫ]",
+        "[ʎ]",
+        "[l]",
+        "[ʟ]"
+      ],
+      "correct": 0,
+      "why": "[ɫ] indica lateral velarizada, possível em coda em algumas variedades.",
+      "ipa": "[ɫ]",
+      "word": "mal"
+    },
+    {
+      "q": "Como se marca o acento primário em IPA?",
+      "options": [
+        "[ː]",
+        "[.]",
+        "[ˈ]",
+        "[ˌ]"
+      ],
+      "correct": 2,
+      "why": "O marcador ˈ antecede a sílaba tônica; ˌ marca acento secundário.",
+      "ipa": "ˈ",
+      "word": "pato"
+    },
+    {
+      "q": "Qual notação é usada para uma transcrição fonética?",
+      "options": [
+        "⟨ ⟩",
+        "{ }",
+        "/ /",
+        "[ ]"
+      ],
+      "correct": 3,
+      "why": "Colchetes [ ] indicam descrição fonética; barras / / identificam análise fonológica.",
+      "ipa": "[ ]",
+      "word": "casa"
+    },
+    {
+      "q": "Qual símbolo representa a oclusiva glotal?",
+      "options": [
+        "[ʔ]",
+        "[h]",
+        "[ʁ]",
+        "[ɣ]"
+      ],
+      "correct": 0,
+      "why": "[ʔ] é oclusiva glotal. Não deve ser presumida em português sem observação da produção.",
+      "ipa": "[ʔ]",
+      "word": null
+    },
+    {
+      "q": "Qual símbolo representa fricativa velar surda?",
+      "options": [
+        "[χ]",
+        "[x]",
+        "[ʁ]",
+        "[ɣ]"
+      ],
+      "correct": 1,
+      "why": "[x] indica fricativa velar surda, possível como realização de R forte em certas variedades.",
+      "ipa": "[x]",
+      "word": "carro"
+    },
+    {
+      "q": "Qual símbolo representa fricativa uvular sonora?",
+      "options": [
+        "[h]",
+        "[x]",
+        "[ʁ]",
+        "[χ]"
+      ],
+      "correct": 2,
+      "why": "[ʁ] é fricativa uvular sonora; também aparece como símbolo abstrato de R forte em algumas convenções.",
+      "ipa": "[ʁ]",
+      "word": "carro"
+    },
+    {
+      "q": "Qual é uma vogal central quase aberta frequentemente usada para final átona de “casa”?",
+      "options": [
+        "[ɑ]",
+        "[ɐ]",
+        "[a]",
+        "[ə]"
+      ],
+      "correct": 1,
+      "why": "[ɐ] pode ocorrer em posição postônica final, como em [ˈka.zɐ].",
+      "ipa": "[ɐ]",
+      "word": "casa"
+    },
+    {
+      "q": "Qual par diferencia qualidade vocálica tônica posterior?",
+      "options": [
+        "avô × avó",
+        "caro × carro",
+        "pai × pau",
+        "sapo × sapos"
+      ],
+      "correct": 0,
+      "why": "Em várias análises do PB, “avô” tem /o/ e “avó” tem /ɔ/.",
+      "ipa": "/o/ × /ɔ/",
+      "word": "avô"
+    },
+    {
+      "q": "O que significa a ligadura ͡ em [d͡ʒ]?",
+      "options": [
+        "Nasalização",
+        "Africação tratada como unidade articulatória",
+        "Acento secundário",
+        "Duração longa"
+      ],
+      "correct": 1,
+      "why": "A ligadura representa a articulação integrada da africada.",
+      "ipa": "[d͡ʒ]",
+      "word": "dia"
+    },
+    {
+      "q": "Qual símbolo indica ausência de vozeamento sobre um segmento?",
+      "options": [
+        "◌̥",
+        "◌̃",
+        "◌̤",
+        "◌̪"
+      ],
+      "correct": 0,
+      "why": "O diacrítico ◌̥ marca desvozeamento; seu emprego depende de observação acústica ou articulatória.",
+      "ipa": "◌̥",
+      "word": null
+    }
+  ],
+  "variation": [
+    {
+      "q": "Na produção [ˈpaʃ.tɐ] de “pasta”, qual fenômeno está exemplificado?",
+      "options": [
+        "Vocalização de /l/",
+        "Sibilante pós-alveolar em coda",
+        "R retroflexo",
+        "Nasalidade"
+      ],
+      "correct": 1,
+      "why": "[ʃ] em coda, antes de [t], é uma realização pós-alveolar da sibilante.",
+      "ipa": "[ˈpaʃ.tɐ]",
+      "word": "pasta"
+    },
+    {
+      "q": "Na produção [ˈpas.tɐ] de “pasta”, como é o S em coda?",
+      "options": [
+        "Alveolar surdo",
+        "Pós-alveolar sonoro",
+        "Glotal surdo",
+        "Palatal nasal"
+      ],
+      "correct": 0,
+      "why": "[s] é a fricativa alveolar surda.",
+      "ipa": "[ˈpas.tɐ]",
+      "word": "pasta"
+    },
+    {
+      "q": "Em [ˈpɔɻ.tɐ] para “porta”, o R em coda é:",
+      "options": [
+        "Fricativa uvular",
+        "Tepe alveolar",
+        "Aproximante retroflexa",
+        "Fricativa glotal"
+      ],
+      "correct": 2,
+      "why": "[ɻ] indica uma realização retroflexa. A palavra não revela, por si, a origem geográfica do falante.",
+      "ipa": "[ˈpɔɻ.tɐ]",
+      "word": "porta"
+    },
+    {
+      "q": "Em [ˈpɔɾ.tɐ] para “porta”, o R em coda é:",
+      "options": [
+        "Tepe alveolar",
+        "Aproximante retroflexa",
+        "Fricativa velar",
+        "Oclusiva glotal"
+      ],
+      "correct": 0,
+      "why": "[ɾ] é um tepe alveolar; pode ocorrer em coda em diferentes variedades.",
+      "ipa": "[ˈpɔɾ.tɐ]",
+      "word": "porta"
+    },
+    {
+      "q": "Em [ˈpɔh.tɐ] para “porta”, qual é o R em coda?",
+      "options": [
+        "[ɻ] retroflexo",
+        "[h] fricativo glotal",
+        "[ʎ] palatal",
+        "[l] lateral"
+      ],
+      "correct": 1,
+      "why": "[h] indica uma realização glotal fricativa possível de R em coda.",
+      "ipa": "[ˈpɔh.tɐ]",
+      "word": "porta"
+    },
+    {
+      "q": "Em [ˈt͡ʃi.ɐ] para “tia”, ocorre:",
+      "options": [
+        "Palatalização/africação de /t/",
+        "Vocalização de /l/",
+        "Nasalização obrigatória",
+        "Rotacismo"
+      ],
+      "correct": 0,
+      "why": "[t͡ʃ] representa a africada em muitas variedades; outras podem produzir [t].",
+      "ipa": "[ˈt͡ʃi.ɐ]",
+      "word": "tia"
+    },
+    {
+      "q": "Em [ˈti.ɐ] para “tia”, o segmento inicial é:",
+      "options": [
+        "Africada pós-alveolar",
+        "Fricativa velar",
+        "Oclusiva alveolar sem africação",
+        "Aproximante retroflexa"
+      ],
+      "correct": 2,
+      "why": "A transcrição usa [t] sem africação; isso não é um erro de pronúncia.",
+      "ipa": "[ˈti.ɐ]",
+      "word": "tia"
+    },
+    {
+      "q": "Em [ˈd͡ʒi.ɐ] para “dia”, a consoante inicial é:",
+      "options": [
+        "Fricativa glotal",
+        "Africada pós-alveolar sonora",
+        "Nasal palatal",
+        "Lateral palatal"
+      ],
+      "correct": 1,
+      "why": "[d͡ʒ] combina oclusão e fricação; a realização varia entre falantes.",
+      "ipa": "[ˈd͡ʒi.ɐ]",
+      "word": "dia"
+    },
+    {
+      "q": "Em [ˈaw.tu] para “alto”, o /l/ em coda foi realizado como:",
+      "options": [
+        "[j]",
+        "[ɫ]",
+        "[w]",
+        "[ʎ]"
+      ],
+      "correct": 2,
+      "why": "[w] é uma realização frequente da vocalização da lateral em coda.",
+      "ipa": "[ˈaw.tu]",
+      "word": "alto"
+    },
+    {
+      "q": "Em [ˈaɫ.to] para “alto”, a lateral em coda foi:",
+      "options": [
+        "Palatalizada",
+        "Velarizada",
+        "Nasalizada",
+        "Africada"
+      ],
+      "correct": 1,
+      "why": "[ɫ] indica lateral velarizada; as variedades diferem na realização de /l/ em coda.",
+      "ipa": "[ˈaɫ.to]",
+      "word": "alto"
+    },
+    {
+      "q": "Em [ˈmeʒ.mu] para “mesmo”, a sibilante em coda é:",
+      "options": [
+        "Pós-alveolar sonora",
+        "Pós-alveolar surda",
+        "Alveolar surda",
+        "Glotal surda"
+      ],
+      "correct": 0,
+      "why": "[ʒ] é pós-alveolar sonora diante de [m].",
+      "ipa": "[ˈmeʒ.mu]",
+      "word": "mesmo"
+    },
+    {
+      "q": "Em [ˈmez.mu] para “mesmo”, a sibilante em coda é:",
+      "options": [
+        "Pós-alveolar surda",
+        "Alveolar sonora",
+        "Pós-alveolar sonora",
+        "Alveolar surda"
+      ],
+      "correct": 1,
+      "why": "[z] é alveolar sonora; contrasta articulatoriamente com [ʒ].",
+      "ipa": "[ˈmez.mu]",
+      "word": "mesmo"
+    },
+    {
+      "q": "Em [miˈni.nu] para “menino”, o primeiro /e/ pode sofrer:",
+      "options": [
+        "Aspiração",
+        "Alçamento pretônico",
+        "Palatalização de nasal",
+        "Apagamento da sílaba"
+      ],
+      "correct": 1,
+      "why": "A vogal pretônica é realizada [i] em uma possibilidade de alçamento.",
+      "ipa": "[miˈni.nu]",
+      "word": "menino"
+    },
+    {
+      "q": "Em [pɛˈtɛ.kɐ] para “peteca”, o [ɛ] inicial exemplifica:",
+      "options": [
+        "Abertura de pretônica",
+        "Desvozeamento",
+        "Redução de consoante",
+        "Duração fonêmica"
+      ],
+      "correct": 0,
+      "why": "Uma pretônica anterior é realizada como vogal média-baixa, fenômeno encontrado em variedades brasileiras.",
+      "ipa": "[pɛˈtɛ.kɐ]",
+      "word": "peteca"
+    },
+    {
+      "q": "Em [ˈka.hu] para “carro”, o R forte é realizado como:",
+      "options": [
+        "[ɻ] aproximante",
+        "[h] fricativa glotal surda",
+        "[ɾ] tepe",
+        "[ʎ] lateral"
+      ],
+      "correct": 1,
+      "why": "O exemplo assume explicitamente uma realização glotal de R forte; não é universal.",
+      "ipa": "[ˈka.hu]",
+      "word": "carro"
+    },
+    {
+      "q": "Em [ˈka.xu] para “carro”, qual é o ponto da fricativa?",
+      "options": [
+        "Velar",
+        "Alveolar",
+        "Labiodental",
+        "Palatal"
+      ],
+      "correct": 0,
+      "why": "[x] é fricativa velar surda.",
+      "ipa": "[ˈka.xu]",
+      "word": "carro"
+    },
+    {
+      "q": "Em [ˈka.ʁu] para “carro”, qual fricativa está indicada?",
+      "options": [
+        "Velar surda",
+        "Uvular sonora",
+        "Glotal surda",
+        "Alveolar sonora"
+      ],
+      "correct": 1,
+      "why": "[ʁ] registra uma fricativa uvular sonora efetiva nesta hipótese.",
+      "ipa": "[ˈka.ʁu]",
+      "word": "carro"
+    },
+    {
+      "q": "Em [ˈka.zɐ] para “casa”, qual realização aparece no final?",
+      "options": [
+        "[ɛ] tônica",
+        "[ɐ] postônica centralizada",
+        "[ĩ] nasal",
+        "[ɔ] tônica"
+      ],
+      "correct": 1,
+      "why": "A vogal final postônica pode centralizar-se como [ɐ].",
+      "ipa": "[ˈka.zɐ]",
+      "word": "casa"
+    },
+    {
+      "q": "Em [mɐ̃j̃] para “mãe”, a marca sobre [j̃] assinala:",
+      "options": [
+        "Nasalização da semivogal",
+        "Fricção pós-alveolar",
+        "Acento secundário",
+        "Glotalização"
+      ],
+      "correct": 0,
+      "why": "[j̃] denota semivogal palatal nasalizada.",
+      "ipa": "[mɐ̃j̃]",
+      "word": "mãe"
+    },
+    {
+      "q": "O que se pode concluir a partir de uma palavra escrita e do estado onde alguém nasceu?",
+      "options": [
+        "É possível determinar toda transcrição estreita",
+        "Todas as realizações de um estado são iguais",
+        "É preciso ouvir a produção para descrever a realização concreta",
+        "O sotaque obriga um único valor de R"
+      ],
+      "correct": 2,
+      "why": "Informação geográfica orienta hipóteses, mas transcrição fonética exige dados observados.",
+      "ipa": "[?]",
+      "word": null
+    },
+    {
+      "q": "Em [ˈnĩ.ɲu] para “ninho”, o til em [ĩ] indica:",
+      "options": [
+        "Alongamento",
+        "Aspiração",
+        "Nasalização coarticulatória",
+        "Ausência de vozeamento"
+      ],
+      "correct": 2,
+      "why": "A vogal pode ser nasalizada pela proximidade de uma nasal palatal.",
+      "ipa": "[ˈnĩ.ɲu]",
+      "word": "ninho"
+    },
+    {
+      "q": "Em [paj] para “pai”, [j] é:",
+      "options": [
+        "Núcleo da sílaba",
+        "Semivogal de ditongo decrescente",
+        "Consoante fricativa",
+        "Vogal nasal"
+      ],
+      "correct": 1,
+      "why": "[j] é não silábico, depois do núcleo [a].",
+      "ipa": "[paj]",
+      "word": "pai"
+    },
+    {
+      "q": "Em [ˈkwa.zi] para “quase”, [w] ocorre:",
+      "options": [
+        "Antes do núcleo [a]",
+        "Depois do núcleo [a]",
+        "Na coda final",
+        "Como nasal bilabial"
+      ],
+      "correct": 0,
+      "why": "[w] é uma semivogal pré-vocálica nesta análise; a estrutura silábica pode receber diferentes interpretações.",
+      "ipa": "[ˈkwa.zi]",
+      "word": "quase"
+    },
+    {
+      "q": "Uma vogal aspirada ou desvozeada deve ser escrita sempre assim em toda palavra átona?",
+      "options": [
+        "Sim, no Brasil todo",
+        "Sim, só em final",
+        "Não: diacríticos dependem da produção observada",
+        "Sim, em fala rápida"
+      ],
+      "correct": 2,
+      "why": "Nem todas as vogais átonas são sistematicamente desvozeadas; anotações estreitas devem ser fundamentadas.",
+      "ipa": "[ḁ]",
+      "word": null
+    }
+  ],
+  "transcription": [
+    {
+      "q": "Transcreva “pato” com acento na primeira sílaba, vogal final [u] e divisão silábica.",
+      "answer": "[ˈpa.tu]",
+      "accepted": [
+        "[ˈpa.tu]"
+      ],
+      "why": "O exemplo assume redução postônica final de /o/ para [u].",
+      "ipa": "[ˈpa.tu]",
+      "word": "pato"
+    },
+    {
+      "q": "Transcreva “caro” com tepe [ɾ], vogal final [u], acento e ponto de divisão.",
+      "answer": "[ˈka.ɾu]",
+      "accepted": [
+        "[ˈka.ɾu]"
+      ],
+      "why": "O R fraco intervocálico aparece como [ɾ].",
+      "ipa": "[ˈka.ɾu]",
+      "word": "caro"
+    },
+    {
+      "q": "Transcreva “carro” com R forte glotal [h], final [u] e divisão silábica.",
+      "answer": "[ˈka.hu]",
+      "accepted": [
+        "[ˈka.hu]"
+      ],
+      "why": "A hipótese descreve uma realização glotal; outras são possíveis.",
+      "ipa": "[ˈka.hu]",
+      "word": "carro"
+    },
+    {
+      "q": "Transcreva “carro” com R forte velar surdo [x], final [u] e divisão silábica.",
+      "answer": "[ˈka.xu]",
+      "accepted": [
+        "[ˈka.xu]"
+      ],
+      "why": "[x] é fricativa velar surda.",
+      "ipa": "[ˈka.xu]",
+      "word": "carro"
+    },
+    {
+      "q": "Transcreva “porta” com [ɻ] em coda, [ɐ] final, acento e divisão silábica.",
+      "answer": "[ˈpɔɻ.tɐ]",
+      "accepted": [
+        "[ˈpɔɻ.tɐ]"
+      ],
+      "why": "[ɻ] marca a aproximante retroflexa hipotetizada.",
+      "ipa": "[ˈpɔɻ.tɐ]",
+      "word": "porta"
+    },
+    {
+      "q": "Transcreva “porta” com tepe [ɾ] em coda, [ɐ] final, acento e divisão silábica.",
+      "answer": "[ˈpɔɾ.tɐ]",
+      "accepted": [
+        "[ˈpɔɾ.tɐ]"
+      ],
+      "why": "[ɾ] é o tepe alveolar usado nesta realização.",
+      "ipa": "[ˈpɔɾ.tɐ]",
+      "word": "porta"
+    },
+    {
+      "q": "Transcreva “pasta” com S pós-alveolar [ʃ], final [ɐ], acento e divisão silábica.",
+      "answer": "[ˈpaʃ.tɐ]",
+      "accepted": [
+        "[ˈpaʃ.tɐ]"
+      ],
+      "why": "[ʃ] é sibilante pós-alveolar surda em coda.",
+      "ipa": "[ˈpaʃ.tɐ]",
+      "word": "pasta"
+    },
+    {
+      "q": "Transcreva “pasta” com S alveolar [s], final [ɐ], acento e divisão silábica.",
+      "answer": "[ˈpas.tɐ]",
+      "accepted": [
+        "[ˈpas.tɐ]"
+      ],
+      "why": "A produção suposta aqui tem fricativa alveolar surda.",
+      "ipa": "[ˈpas.tɐ]",
+      "word": "pasta"
+    },
+    {
+      "q": "Transcreva “tia” com [t͡ʃ] inicial, [ɐ] final, acento e divisão silábica.",
+      "answer": "[ˈt͡ʃi.ɐ]",
+      "accepted": [
+        "[ˈt͡ʃi.ɐ]"
+      ],
+      "why": "A consoante inicial foi palatalizada e africada.",
+      "ipa": "[ˈt͡ʃi.ɐ]",
+      "word": "tia"
+    },
+    {
+      "q": "Transcreva “tia” sem palatalização: [t] inicial, [ɐ] final, acento e divisão silábica.",
+      "answer": "[ˈti.ɐ]",
+      "accepted": [
+        "[ˈti.ɐ]"
+      ],
+      "why": "A realização com [t] é válida em variedades não palatalizantes.",
+      "ipa": "[ˈti.ɐ]",
+      "word": "tia"
+    },
+    {
+      "q": "Transcreva “dia” com [d͡ʒ] inicial, [ɐ] final, acento e divisão silábica.",
+      "answer": "[ˈd͡ʒi.ɐ]",
+      "accepted": [
+        "[ˈd͡ʒi.ɐ]"
+      ],
+      "why": "[d͡ʒ] é africada pós-alveolar sonora.",
+      "ipa": "[ˈd͡ʒi.ɐ]",
+      "word": "dia"
+    },
+    {
+      "q": "Transcreva “alto” com vocalização da lateral para [w], final [u], acento e divisão silábica.",
+      "answer": "[ˈaw.tu]",
+      "accepted": [
+        "[ˈaw.tu]"
+      ],
+      "why": "Aqui /l/ em coda foi vocalizado para [w].",
+      "ipa": "[ˈaw.tu]",
+      "word": "alto"
+    },
+    {
+      "q": "Transcreva “chave” com [ʃ] inicial, [i] postônico final, acento e divisão silábica.",
+      "answer": "[ˈʃa.vi]",
+      "accepted": [
+        "[ˈʃa.vi]"
+      ],
+      "why": "O dígrafo ch corresponde a [ʃ] nessa palavra.",
+      "ipa": "[ˈʃa.vi]",
+      "word": "chave"
+    },
+    {
+      "q": "Transcreva “casa” com [z] intervocálico, [ɐ] postônico, acento e divisão silábica.",
+      "answer": "[ˈka.zɐ]",
+      "accepted": [
+        "[ˈka.zɐ]"
+      ],
+      "why": "A letra s intervocálica tem realização [z] neste exemplo.",
+      "ipa": "[ˈka.zɐ]",
+      "word": "casa"
+    },
+    {
+      "q": "Transcreva “menino” com alçamento pretônico para [i], final [u], acento e divisão silábica.",
+      "answer": "[miˈni.nu]",
+      "accepted": [
+        "[miˈni.nu]"
+      ],
+      "why": "O exemplo usa [i] como primeira vogal pretônica.",
+      "ipa": "[miˈni.nu]",
+      "word": "menino"
+    },
+    {
+      "q": "Transcreva “palha” com lateral palatal [ʎ], final [ɐ], acento e divisão silábica.",
+      "answer": "[ˈpa.ʎɐ]",
+      "accepted": [
+        "[ˈpa.ʎɐ]"
+      ],
+      "why": "[ʎ] é lateral palatal.",
+      "ipa": "[ˈpa.ʎɐ]",
+      "word": "palha"
+    },
+    {
+      "q": "Transcreva “ninho” com vogal [ĩ] nasalizada, nasal [ɲ], final [u], acento e divisão silábica.",
+      "answer": "[ˈnĩ.ɲu]",
+      "accepted": [
+        "[ˈnĩ.ɲu]"
+      ],
+      "why": "O til marca nasalização da vogal por coarticulação.",
+      "ipa": "[ˈnĩ.ɲu]",
+      "word": "ninho"
+    },
+    {
+      "q": "Transcreva “mesmo” com [ʒ] na coda, final [u], acento e divisão silábica.",
+      "answer": "[ˈmeʒ.mu]",
+      "accepted": [
+        "[ˈmeʒ.mu]"
+      ],
+      "why": "[ʒ] indica sibilante pós-alveolar sonora.",
+      "ipa": "[ˈmeʒ.mu]",
+      "word": "mesmo"
+    },
+    {
+      "q": "Transcreva “mesmo” com [z] na coda, final [u], acento e divisão silábica.",
+      "answer": "[ˈmez.mu]",
+      "accepted": [
+        "[ˈmez.mu]"
+      ],
+      "why": "[z] indica sibilante alveolar sonora.",
+      "ipa": "[ˈmez.mu]",
+      "word": "mesmo"
+    },
+    {
+      "q": "Transcreva o monossílabo “pai” como [p] + [a] + semivogal [j], entre colchetes.",
+      "answer": "[paj]",
+      "accepted": [
+        "[paj]"
+      ],
+      "why": "O segundo elemento [j] não é núcleo silábico.",
+      "ipa": "[paj]",
+      "word": "pai"
+    },
+    {
+      "q": "Transcreva o monossílabo “mau” como [m] + [a] + semivogal [w], entre colchetes.",
+      "answer": "[maw]",
+      "accepted": [
+        "[maw]"
+      ],
+      "why": "O segundo elemento [w] é não silábico e labiovelar.",
+      "ipa": "[maw]",
+      "word": "mau"
+    },
+    {
+      "q": "Transcreva “mãe” com vogal central nasal [ɐ̃] e semivogal nasal [j̃], entre colchetes.",
+      "answer": "[mɐ̃j̃]",
+      "accepted": [
+        "[mɐ̃j̃]"
+      ],
+      "why": "O til é usado na vogal e na semivogal.",
+      "ipa": "[mɐ̃j̃]",
+      "word": "mãe"
+    },
+    {
+      "q": "Transcreva “mão” com vogal central nasal [ɐ̃] e semivogal nasal [w̃], entre colchetes.",
+      "answer": "[mɐ̃w̃]",
+      "accepted": [
+        "[mɐ̃w̃]"
+      ],
+      "why": "O ditongo nasal decrescente tem [w̃] como segundo elemento nesta convenção.",
+      "ipa": "[mɐ̃w̃]",
+      "word": "mão"
+    },
+    {
+      "q": "Transcreva o monossílabo “pé” com a vogal média-baixa anterior [ɛ], entre colchetes.",
+      "answer": "[pɛ]",
+      "accepted": [
+        "[pɛ]"
+      ],
+      "why": "[ɛ] contrasta com [e] na posição tônica de referência.",
+      "ipa": "[pɛ]",
+      "word": "pé"
+    }
+  ]
+}

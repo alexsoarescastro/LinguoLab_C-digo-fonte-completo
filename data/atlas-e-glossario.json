@@ -1,0 +1,978 @@
+{
+  "atlas": [
+    {
+      "group": "Oclusivas",
+      "sym": "p",
+      "word": "pato",
+      "desc": "bilabial surda",
+      "ex": "[ˈpa.tu]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Oclusivas",
+      "sym": "b",
+      "word": "bala",
+      "desc": "bilabial sonora",
+      "ex": "[ˈba.lɐ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Oclusivas",
+      "sym": "t",
+      "word": "tia",
+      "desc": "dentoalveolar surda",
+      "ex": "[ˈti.ɐ]",
+      "ctx": "sem palatalização",
+      "alt": ""
+    },
+    {
+      "group": "Oclusivas",
+      "sym": "d",
+      "word": "dia",
+      "desc": "dentoalveolar sonora",
+      "ex": "[ˈdi.ɐ]",
+      "ctx": "sem palatalização",
+      "alt": ""
+    },
+    {
+      "group": "Oclusivas",
+      "sym": "k",
+      "word": "casa",
+      "desc": "velar surda",
+      "ex": "[ˈka.zɐ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Oclusivas",
+      "sym": "ɡ",
+      "word": "gato",
+      "desc": "velar sonora",
+      "ex": "[ˈɡa.tu]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Africadas",
+      "sym": "t͡ʃ",
+      "word": "tia",
+      "desc": "pós-alveolar surda",
+      "ex": "[ˈt͡ʃi.ɐ]",
+      "ctx": "variedades palatalizantes",
+      "alt": ""
+    },
+    {
+      "group": "Africadas",
+      "sym": "d͡ʒ",
+      "word": "dia",
+      "desc": "pós-alveolar sonora",
+      "ex": "[ˈd͡ʒi.ɐ]",
+      "ctx": "variedades palatalizantes",
+      "alt": ""
+    },
+    {
+      "group": "Africadas",
+      "sym": "t͡s",
+      "word": "tsunami",
+      "desc": "alveolar surda",
+      "ex": "[t͡suˈnɐ.mi]",
+      "ctx": "em adaptações de empréstimos e variantes",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "f",
+      "word": "faca",
+      "desc": "labiodental surda",
+      "ex": "[ˈfa.kɐ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "v",
+      "word": "vaca",
+      "desc": "labiodental sonora",
+      "ex": "[ˈva.kɐ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "s",
+      "word": "sapo",
+      "desc": "alveolar surda",
+      "ex": "[ˈsa.pu]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "z",
+      "word": "zebra",
+      "desc": "alveolar sonora",
+      "ex": "[ˈzɛ.bɾɐ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "ʃ",
+      "word": "chá",
+      "desc": "pós-alveolar surda",
+      "ex": "[ʃa]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "ʒ",
+      "word": "já",
+      "desc": "pós-alveolar sonora",
+      "ex": "[ʒa]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "x",
+      "word": "carro",
+      "desc": "velar surda",
+      "ex": "[ˈka.xu]",
+      "ctx": "R forte",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "ɣ",
+      "word": "carro",
+      "desc": "velar sonora",
+      "ex": "[ˈka.ɣu]",
+      "ctx": "R forte variável",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "χ",
+      "word": "carro",
+      "desc": "uvular surda",
+      "ex": "[ˈka.χu]",
+      "ctx": "R forte variável",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "ʁ",
+      "word": "carro",
+      "desc": "uvular sonora",
+      "ex": "[ˈka.ʁu]",
+      "ctx": "R forte variável",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "h",
+      "word": "carro",
+      "desc": "glotal surda",
+      "ex": "[ˈka.hu]",
+      "ctx": "R forte variável",
+      "alt": ""
+    },
+    {
+      "group": "Fricativas",
+      "sym": "ɦ",
+      "word": "carro",
+      "desc": "glotal sonora/soprosa",
+      "ex": "[ˈka.ɦu]",
+      "ctx": "R forte variável",
+      "alt": ""
+    },
+    {
+      "group": "Nasais",
+      "sym": "m",
+      "word": "mala",
+      "desc": "bilabial",
+      "ex": "[ˈma.lɐ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Nasais",
+      "sym": "n",
+      "word": "nada",
+      "desc": "alveolar",
+      "ex": "[ˈna.dɐ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Nasais",
+      "sym": "ɲ",
+      "word": "ninho",
+      "desc": "palatal",
+      "ex": "[ˈnĩ.ɲu]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Nasais",
+      "sym": "ŋ",
+      "word": "banco",
+      "desc": "velar em coda, análise fonética possível",
+      "ex": "[ˈbɐ̃ŋ.ku]",
+      "ctx": "oclusão nasal pode não estar presente; representação depende do dado",
+      "alt": ""
+    },
+    {
+      "group": "Laterais",
+      "sym": "l",
+      "word": "lata",
+      "desc": "alveolar",
+      "ex": "[ˈla.tɐ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Laterais",
+      "sym": "ɫ",
+      "word": "mal",
+      "desc": "alveolar velarizada",
+      "ex": "[maɫ]",
+      "ctx": "variação de /l/ em coda",
+      "alt": ""
+    },
+    {
+      "group": "Laterais",
+      "sym": "ʎ",
+      "word": "palha",
+      "desc": "palatal",
+      "ex": "[ˈpa.ʎɐ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Róticos",
+      "sym": "ɾ",
+      "word": "caro",
+      "desc": "tepe alveolar",
+      "ex": "[ˈka.ɾu]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Róticos",
+      "sym": "r",
+      "word": "carro",
+      "desc": "vibrante alveolar múltipla",
+      "ex": "[ˈka.ru]",
+      "ctx": "realização regional/contextual possível",
+      "alt": ""
+    },
+    {
+      "group": "Róticos",
+      "sym": "ɻ",
+      "word": "porta",
+      "desc": "aproximante retroflexa",
+      "ex": "[ˈpɔɻ.tɐ]",
+      "ctx": "coda retroflexa",
+      "alt": ""
+    },
+    {
+      "group": "Róticos",
+      "sym": "ɹ",
+      "word": "porta",
+      "desc": "aproximante alveolar",
+      "ex": "[ˈpɔɹ.tɐ]",
+      "ctx": "coda aproximante em certas análises",
+      "alt": ""
+    },
+    {
+      "group": "Vogais orais",
+      "sym": "i",
+      "word": "vi",
+      "desc": "alta anterior não arredondada",
+      "ex": "[vi]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais orais",
+      "sym": "ɪ",
+      "word": "leite",
+      "desc": "alta quase anterior relaxada",
+      "ex": "[ˈlej.tɪ]",
+      "ctx": "postônica em realização possível",
+      "alt": ""
+    },
+    {
+      "group": "Vogais orais",
+      "sym": "e",
+      "word": "vê",
+      "desc": "média-alta anterior",
+      "ex": "[ve]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais orais",
+      "sym": "ɛ",
+      "word": "pé",
+      "desc": "média-baixa anterior",
+      "ex": "[pɛ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais orais",
+      "sym": "a",
+      "word": "pá",
+      "desc": "baixa central/anterior conforme falante",
+      "ex": "[pa]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais orais",
+      "sym": "ɐ",
+      "word": "casa",
+      "desc": "central quase aberta",
+      "ex": "[ˈka.zɐ]",
+      "ctx": "final átona",
+      "alt": ""
+    },
+    {
+      "group": "Vogais orais",
+      "sym": "ə",
+      "word": "casa",
+      "desc": "central média",
+      "ex": "[ˈka.zə]",
+      "ctx": "representação possível em abordagem específica, não generalizar",
+      "alt": ""
+    },
+    {
+      "group": "Vogais orais",
+      "sym": "ɔ",
+      "word": "pó",
+      "desc": "média-baixa posterior",
+      "ex": "[pɔ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais orais",
+      "sym": "o",
+      "word": "avô",
+      "desc": "média-alta posterior",
+      "ex": "[aˈvo]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais orais",
+      "sym": "u",
+      "word": "tu",
+      "desc": "alta posterior",
+      "ex": "[tu]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais orais",
+      "sym": "ʊ",
+      "word": "bolo",
+      "desc": "alta quase posterior relaxada",
+      "ex": "[ˈbo.lʊ]",
+      "ctx": "final átona em algumas descrições",
+      "alt": ""
+    },
+    {
+      "group": "Vogais nasais",
+      "sym": "ĩ",
+      "word": "fim",
+      "desc": "alta anterior nasal",
+      "ex": "[fĩ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais nasais",
+      "sym": "ẽ",
+      "word": "dente",
+      "desc": "média anterior nasal",
+      "ex": "[ˈdẽ.t͡ʃi]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais nasais",
+      "sym": "ɐ̃",
+      "word": "canto",
+      "desc": "central nasal",
+      "ex": "[ˈkɐ̃.tu]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais nasais",
+      "sym": "ã",
+      "word": "canto",
+      "desc": "baixa nasal (qualidade alternativa)",
+      "ex": "[ˈkã.tu]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais nasais",
+      "sym": "õ",
+      "word": "onda",
+      "desc": "posterior média nasal",
+      "ex": "[ˈõ.dɐ]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Vogais nasais",
+      "sym": "ũ",
+      "word": "mundo",
+      "desc": "alta posterior nasal",
+      "ex": "[ˈmũ.du]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Semivogais",
+      "sym": "j",
+      "word": "pai",
+      "desc": "aproximante palatal",
+      "ex": "[paj]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Semivogais",
+      "sym": "w",
+      "word": "pau",
+      "desc": "aproximante labiovelar",
+      "ex": "[paw]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Semivogais",
+      "sym": "j̃",
+      "word": "mãe",
+      "desc": "palatal nasalizada",
+      "ex": "[mɐ̃j̃]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Semivogais",
+      "sym": "w̃",
+      "word": "mão",
+      "desc": "labiovelar nasalizada",
+      "ex": "[mɐ̃w̃]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Diacríticos",
+      "sym": "tʰ",
+      "word": "tia",
+      "desc": "aspiração após soltura",
+      "ex": "[ˈtʰi.ɐ]",
+      "ctx": "aplicável se de fato audível",
+      "alt": ""
+    },
+    {
+      "group": "Diacríticos",
+      "sym": "d̪",
+      "word": "dado",
+      "desc": "articulação dental",
+      "ex": "[ˈd̪a.du]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Diacríticos",
+      "sym": "t̪",
+      "word": "teto",
+      "desc": "articulação dental",
+      "ex": "[ˈt̪ɛ.tu]",
+      "ctx": "",
+      "alt": ""
+    },
+    {
+      "group": "Diacríticos",
+      "sym": "n̪",
+      "word": "antes",
+      "desc": "nasal dentalizada por assimilação",
+      "ex": "[ˈɐ̃n̪.t͡ʃis]",
+      "ctx": "verifique presença de segmento nasal",
+      "alt": ""
+    },
+    {
+      "group": "Diacríticos",
+      "sym": "lʲ",
+      "word": "luz",
+      "desc": "palatalização secundária",
+      "ex": "[lʲus]",
+      "ctx": "som ilustrativo de diacrítico, exige realização atestada",
+      "alt": ""
+    },
+    {
+      "group": "Diacríticos",
+      "sym": "t̚",
+      "word": "pato",
+      "desc": "oclusiva sem soltura audível",
+      "ex": "[ˈpat̚]",
+      "ctx": "em contextos específicos",
+      "alt": ""
+    },
+    {
+      "group": "Diacríticos",
+      "sym": "u̥",
+      "word": "tudo",
+      "desc": "desvozeamento final",
+      "ex": "[ˈtu.du̥]",
+      "ctx": "fala rápida/sussurrada, se observado",
+      "alt": ""
+    },
+    {
+      "group": "Diacríticos",
+      "sym": "ɪ̥",
+      "word": "leite",
+      "desc": "vogal final desvozeada",
+      "ex": "[ˈlej.t͡ʃɪ̥]",
+      "ctx": "variedade e contexto",
+      "alt": ""
+    },
+    {
+      "group": "Diacríticos",
+      "sym": "aː",
+      "word": "pá",
+      "desc": "duração prolongada",
+      "ex": "[paː]",
+      "ctx": "ênfase ou contexto prosódico",
+      "alt": ""
+    },
+    {
+      "group": "Diacríticos",
+      "sym": "ʔ",
+      "word": "ah",
+      "desc": "oclusão glotal",
+      "ex": "[aʔ]",
+      "ctx": "fronteira/ênfase possível",
+      "alt": ""
+    }
+  ],
+  "phonation": [
+    [
+      "p b",
+      "Surdo × sonoro",
+      "[p] sem vibração periódica durante a oclusão; [b] com vozeamento possível."
+    ],
+    [
+      "ʔ",
+      "Oclusão glotal",
+      "Fechamento glotal; pode ocorrer em fronteiras ou estratégias expressivas, não fonema lexical geral."
+    ],
+    [
+      "h ɦ",
+      "Glotal surdo × sonoro",
+      "Exemplos de realizações de R forte em diferentes variedades."
+    ],
+    [
+      "◌̤",
+      "Voz soprosa",
+      "Diacrítico de fonação soprosa; descreve qualidade vocal, não um novo fonema."
+    ],
+    [
+      "◌̰",
+      "Voz crepitante",
+      "Diacrítico de laringalização/creaky voice; uso somente se observado."
+    ],
+    [
+      "◌̥",
+      "Desvozeamento",
+      "Por exemplo [u̥] em vogal final enfraquecida."
+    ],
+    [
+      "◌ʰ",
+      "Aspiração",
+      "Por exemplo [tʰ]; diferente da fricativa [h]."
+    ],
+    [
+      "ˈ ˌ",
+      "Proeminência",
+      "Marcas de acento primário e secundário em transcrição."
+    ]
+  ],
+  "diph": [
+    [
+      "Ditongo oral decrescente",
+      "pai",
+      "[paj]",
+      "O núcleo precede o elemento não silábico."
+    ],
+    [
+      "Ditongo oral decrescente",
+      "céu",
+      "[sɛw]",
+      "Trajetória de núcleo anterior médio-baixo para aproximante [w]."
+    ],
+    [
+      "Ditongo oral decrescente",
+      "boi",
+      "[boj]",
+      "A trajetória [oj] pode variar foneticamente."
+    ],
+    [
+      "Ditongo oral decrescente",
+      "pau",
+      "[paw]",
+      "Também se admite [paʊ̯] como descrição mais fina."
+    ],
+    [
+      "Ditongo nasal decrescente",
+      "mãe",
+      "[mɐ̃j̃]",
+      "A nasalização pode atingir núcleo e aproximante."
+    ],
+    [
+      "Ditongo nasal decrescente",
+      "mão",
+      "[mɐ̃w̃]",
+      "Transcrições alternativas [mɐ̃ʊ̯̃] dependem do sistema."
+    ],
+    [
+      "Ditongo crescente",
+      "água",
+      "[ˈa.ɡwɐ]",
+      "O elemento pré-nuclear [w] pode integrar o ataque complexo, segundo análise."
+    ],
+    [
+      "Ditongo crescente",
+      "quase",
+      "[ˈkwa.zi]",
+      "A distribuição silábica é discutida na literatura."
+    ],
+    [
+      "Hiato",
+      "país",
+      "[paˈis]",
+      "Duas vogais nucleares em sílabas distintas."
+    ],
+    [
+      "Contraste de sílaba",
+      "pais",
+      "[pajs]",
+      "Uma sílaba com ditongo + coda sibilante."
+    ],
+    [
+      "Tritongo fonético",
+      "Paraguai",
+      "[pa.ɾaˈɡwaj]",
+      "Sequência [waj], análise de estrutura variada."
+    ],
+    [
+      "Tritongo fonético",
+      "qual",
+      "[kwaw]",
+      "[waw] possível; estatuto estrutural dos deslizamentos depende da análise."
+    ]
+  ],
+  "examples": [
+    [
+      "porta",
+      "[ˈpɔɾ.tɐ]",
+      "tepe em coda"
+    ],
+    [
+      "porta",
+      "[ˈpɔɻ.tɐ]",
+      "aproximante retroflexa em coda"
+    ],
+    [
+      "porta",
+      "[ˈpɔh.tɐ]",
+      "fricativa glotal em coda"
+    ],
+    [
+      "carro",
+      "[ˈka.hu]",
+      "R forte glotal"
+    ],
+    [
+      "carro",
+      "[ˈka.ʁu]",
+      "R forte uvular"
+    ],
+    [
+      "tia",
+      "[ˈti.ɐ]",
+      "oclusiva antes de [i]"
+    ],
+    [
+      "tia",
+      "[ˈt͡ʃi.ɐ]",
+      "africada antes de [i]"
+    ],
+    [
+      "pasta",
+      "[ˈpas.tɐ]",
+      "coda alveolar"
+    ],
+    [
+      "pasta",
+      "[ˈpaʃ.tɐ]",
+      "coda pós-alveolar"
+    ],
+    [
+      "peteca",
+      "[peˈtɛ.kɐ]",
+      "pretônica fechada"
+    ],
+    [
+      "peteca",
+      "[pɛˈtɛ.kɐ]",
+      "pretônica aberta"
+    ],
+    [
+      "alto",
+      "[ˈaw.tu]",
+      "/l/ vocalizado"
+    ],
+    [
+      "alto",
+      "[ˈaɫ.tu]",
+      "/l/ velarizado"
+    ]
+  ],
+  "regional": {
+    "retro": [
+      "R retroflexo em coda",
+      "porta [ˈpɔɻ.tɐ]; perto [ˈpɛɻ.tu]",
+      "Escute o grau de retroflexão e distinga aproximante de fricativa."
+    ],
+    "fric": [
+      "R fricativo em coda",
+      "porta [ˈpɔh.tɐ]; mar [mah]",
+      "Há variação [h, ɦ, x, χ, ʁ], condicionada por contexto e falante."
+    ],
+    "tap": [
+      "R tepe em coda",
+      "porta [ˈpɔɾ.tɐ]",
+      "Diferencie tepe de vibrante e de aproximante."
+    ],
+    "palS": [
+      "S pós-alveolar em coda",
+      "pasta [ˈpaʃ.tɐ]; mesmo [ˈmeʒ.mu]",
+      "Compare a assimilação de sonoridade e o lugar pós-alveolar."
+    ],
+    "alveS": [
+      "S alveolar em coda",
+      "pasta [ˈpas.tɐ]; mesmo [ˈmez.mu]",
+      "Compare com a variante pós-alveolar."
+    ],
+    "palTD": [
+      "Palatalização de /t d/",
+      "tia [ˈt͡ʃi.ɐ]; dia [ˈd͡ʒi.ɐ]",
+      "Verifique presença de fechamento + fricção."
+    ],
+    "plainTD": [
+      "Ausência de africamento /t d/",
+      "tia [ˈti.ɐ]; dia [ˈdi.ɐ]",
+      "A oclusiva alveolar/dental mantém-se sem fricção africada."
+    ],
+    "openPre": [
+      "Abertura de pretônicas",
+      "peteca [pɛˈtɛ.kɐ]; colégio [kɔˈlɛ.ʒju]",
+      "Não atribua a um estado inteiro; observe harmonia, morfologia e variação."
+    ]
+  },
+  "gloss": [
+    [
+      "Alofone",
+      "Realização contextual, regional ou estilística relacionada a uma categoria fonológica."
+    ],
+    [
+      "Fonema",
+      "Unidade contrastiva postulada em uma análise fonológica."
+    ],
+    [
+      "Fone",
+      "Segmento realizado, representado entre colchetes."
+    ],
+    [
+      "Transcrição ampla",
+      "Notação que abstrai detalhes fonéticos secundários."
+    ],
+    [
+      "Transcrição estreita",
+      "Notação que explicita detalhes audíveis ou medidos."
+    ],
+    [
+      "Fonação",
+      "Mecanismo laríngeo que excita o fluxo de ar e produz voz."
+    ],
+    [
+      "Glote",
+      "Espaço entre as pregas vocais."
+    ],
+    [
+      "Pregas vocais",
+      "Tecidos da laringe que podem vibrar durante fonação."
+    ],
+    [
+      "VOT",
+      "Voice onset time: intervalo entre liberação de oclusão e início de vozeamento."
+    ],
+    [
+      "F0",
+      "Frequência fundamental, estimativa da periodicidade glotal."
+    ],
+    [
+      "Formantes",
+      "Picos de ressonância do trato vocal; F1/F2 são particularmente úteis para vogais."
+    ],
+    [
+      "Fricativa",
+      "Produzida com constrição suficiente para gerar turbulência."
+    ],
+    [
+      "Africada",
+      "Segmento complexo de fechamento e fricção em sequência estreita."
+    ],
+    [
+      "Aproximante",
+      "Constrição sem turbulência fricativa sustentada."
+    ],
+    [
+      "Tepe",
+      "Contato articulatório rápido, tipicamente único."
+    ],
+    [
+      "Vibrante",
+      "Contato(s) por vibração de articulador sob fluxo de ar."
+    ],
+    [
+      "Retroflexo",
+      "Articulação com ponta/subápice da língua curvado ou posteriorizado."
+    ],
+    [
+      "Coda",
+      "Posição após núcleo dentro da sílaba."
+    ],
+    [
+      "Ataque",
+      "Posição consonantal anterior ao núcleo silábico."
+    ],
+    [
+      "Núcleo",
+      "Constituinte silábico mais sonoro, geralmente vocálico."
+    ],
+    [
+      "Ditongo",
+      "Trajetória vocálica dentro de uma unidade silábica, dependendo da análise."
+    ],
+    [
+      "Tritongo",
+      "Sequência de três qualidades vocálicas dentro de uma sílaba na análise tradicional."
+    ],
+    [
+      "Hiato",
+      "Sequência de núcleos vocálicos em sílabas separadas."
+    ],
+    [
+      "Nasalização",
+      "Acoplamento da cavidade nasal ao trato oral."
+    ],
+    [
+      "Palatalização",
+      "Articulação secundária ou mudança articulatória voltada à região palatal."
+    ],
+    [
+      "Africamento",
+      "Realização oclusiva + fricativa de um segmento."
+    ],
+    [
+      "Vocalização",
+      "Mudança de uma consoante para realização vocálica/aproximante, como /l/→[w]."
+    ],
+    [
+      "Alçamento",
+      "Aumento de altura articulatória de uma vogal."
+    ],
+    [
+      "Coarticulação",
+      "Sobreposição temporal de gestos articulatórios."
+    ],
+    [
+      "Ressilabificação",
+      "Reorganização de limites silábicos na fala encadeada."
+    ],
+    [
+      "Tessitura",
+      "Faixa de frequências de F0 habitualmente explorada pela voz."
+    ],
+    [
+      "Ritmo",
+      "Organização temporal e hierárquica de proeminências."
+    ],
+    [
+      "Entoação",
+      "Padrões de variação de F0 associados à estrutura prosódica/discursiva."
+    ],
+    [
+      "Sopro",
+      "Qualidade vocal associada a maior fluxo glotal durante fonação."
+    ],
+    [
+      "Voz crepitante",
+      "Fonação de pulsos irregulares, muitas vezes baixa frequência."
+    ],
+    [
+      "Intensidade",
+      "Energia acústica por unidade de área, relacionada mas não idêntica ao volume percebido."
+    ],
+    [
+      "Duração",
+      "Extensão temporal mensurável de segmento ou evento."
+    ],
+    [
+      "Espectrograma",
+      "Energia em função de frequência e tempo."
+    ],
+    [
+      "Espectro",
+      "Energia ou amplitude em função da frequência em um intervalo."
+    ],
+    [
+      "Waveform",
+      "Amplitude do sinal ao longo do tempo."
+    ],
+    [
+      "Barra / /",
+      "Notação convencional de transcrição fonológica."
+    ],
+    [
+      "Colchete [ ]",
+      "Notação convencional de transcrição fonética."
+    ],
+    [
+      "Diacrítico",
+      "Sinal acrescentado ao símbolo-base para codificar propriedade articulatória/fonatória."
+    ],
+    [
+      "Haplologia",
+      "Redução de sílabas similares adjacentes em certos contextos."
+    ],
+    [
+      "Neutralização",
+      "Ausência contextual de contraste que existe em outra posição."
+    ]
+  ]
+}

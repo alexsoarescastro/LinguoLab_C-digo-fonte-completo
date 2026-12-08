@@ -1,0 +1,569 @@
+[
+  {
+    "symbol": "p",
+    "category": "Consoantes de referência",
+    "name": "oclusiva bilabial surda",
+    "example": "pato",
+    "why": "Feche os dois lábios e solte a pressão sem vibração laríngea."
+  },
+  {
+    "symbol": "b",
+    "category": "Consoantes de referência",
+    "name": "oclusiva bilabial sonora",
+    "example": "bala",
+    "why": "Fechamento bilabial, com vozeamento."
+  },
+  {
+    "symbol": "t",
+    "category": "Consoantes de referência",
+    "name": "oclusiva dentoalveolar surda",
+    "example": "teto",
+    "why": "Contato da língua com a região dental/alveolar, seguido de soltura."
+  },
+  {
+    "symbol": "d",
+    "category": "Consoantes de referência",
+    "name": "oclusiva dentoalveolar sonora",
+    "example": "dado",
+    "why": "Como [t], mas com vozeamento."
+  },
+  {
+    "symbol": "k",
+    "category": "Consoantes de referência",
+    "name": "oclusiva velar surda",
+    "example": "casa",
+    "why": "Dorso da língua aproxima-se do véu palatino e interrompe o fluxo."
+  },
+  {
+    "symbol": "ɡ",
+    "category": "Consoantes de referência",
+    "name": "oclusiva velar sonora",
+    "example": "gato",
+    "why": "Oclusiva velar com vibração laríngea."
+  },
+  {
+    "symbol": "f",
+    "category": "Consoantes de referência",
+    "name": "fricativa labiodental surda",
+    "example": "faca",
+    "why": "Lábio inferior aproxima-se dos incisivos superiores, gerando fricção."
+  },
+  {
+    "symbol": "v",
+    "category": "Consoantes de referência",
+    "name": "fricativa labiodental sonora",
+    "example": "vaca",
+    "why": "Fricção labiodental com vozeamento."
+  },
+  {
+    "symbol": "s",
+    "category": "Consoantes de referência",
+    "name": "fricativa alveolar surda",
+    "example": "sapo",
+    "why": "Canal estreito diante dos alvéolos, com ruído sibilante."
+  },
+  {
+    "symbol": "z",
+    "category": "Consoantes de referência",
+    "name": "fricativa alveolar sonora",
+    "example": "zebra",
+    "why": "Fricção alveolar com vozeamento."
+  },
+  {
+    "symbol": "ʃ",
+    "category": "Consoantes de referência",
+    "name": "fricativa pós-alveolar surda",
+    "example": "chá",
+    "why": "Fricção mais posterior do que [s]."
+  },
+  {
+    "symbol": "ʒ",
+    "category": "Consoantes de referência",
+    "name": "fricativa pós-alveolar sonora",
+    "example": "jato",
+    "why": "Fricção pós-alveolar com vozeamento."
+  },
+  {
+    "symbol": "m",
+    "category": "Consoantes de referência",
+    "name": "nasal bilabial sonora",
+    "example": "mala",
+    "why": "Feche os lábios; abaixe o véu palatino para ressonância nasal."
+  },
+  {
+    "symbol": "n",
+    "category": "Consoantes de referência",
+    "name": "nasal alveolar sonora",
+    "example": "nada",
+    "why": "Contato alveolar e passagem nasal do ar."
+  },
+  {
+    "symbol": "ɲ",
+    "category": "Consoantes de referência",
+    "name": "nasal palatal sonora",
+    "example": "ninho",
+    "why": "Corpo da língua na região palatal, com saída nasal."
+  },
+  {
+    "symbol": "l",
+    "category": "Consoantes de referência",
+    "name": "aproximante lateral alveolar sonora",
+    "example": "lata",
+    "why": "Contato alveolar central com passagem lateral do ar."
+  },
+  {
+    "symbol": "ʎ",
+    "category": "Consoantes de referência",
+    "name": "aproximante lateral palatal sonora",
+    "example": "palha",
+    "why": "Contato palatal com fluxo pelos lados da língua."
+  },
+  {
+    "symbol": "ɾ",
+    "category": "Consoantes de referência",
+    "name": "tepe alveolar sonoro",
+    "example": "caro",
+    "why": "Contato muito breve da ponta da língua na região alveolar."
+  },
+  {
+    "symbol": "ʁ",
+    "category": "Consoantes de referência",
+    "name": "fricativa uvular sonora (uma variante do R forte)",
+    "example": "carro",
+    "why": "Aproximação do dorso da língua à úvula; não é a pronúncia obrigatória do R forte."
+  },
+  {
+    "symbol": "t͡ʃ",
+    "category": "Variantes consonantais",
+    "name": "africada pós-alveolar surda",
+    "example": "tia",
+    "why": "Palatalização possível de /t/ diante de [i]."
+  },
+  {
+    "symbol": "d͡ʒ",
+    "category": "Variantes consonantais",
+    "name": "africada pós-alveolar sonora",
+    "example": "dia",
+    "why": "Palatalização possível de /d/ diante de [i]."
+  },
+  {
+    "symbol": "ɻ",
+    "category": "Variantes consonantais",
+    "name": "aproximante retroflexa",
+    "example": "porta",
+    "why": "R em coda com retração da ponta da língua, em certas variedades."
+  },
+  {
+    "symbol": "ɹ",
+    "category": "Variantes consonantais",
+    "name": "aproximante alveolar",
+    "example": "porta",
+    "why": "Aproximante não retroflexa em algumas descrições de róticos."
+  },
+  {
+    "symbol": "h",
+    "category": "Variantes consonantais",
+    "name": "fricativa glotal surda",
+    "example": "carro",
+    "why": "Fricção glotal; realização frequente de R forte e R em coda."
+  },
+  {
+    "symbol": "ɦ",
+    "category": "Variantes consonantais",
+    "name": "fricativa glotal sonora",
+    "example": "carro",
+    "why": "Realização sonora glotal contextual, requer comprovação."
+  },
+  {
+    "symbol": "x",
+    "category": "Variantes consonantais",
+    "name": "fricativa velar surda",
+    "example": "carro",
+    "why": "Fricção entre dorso e véu palatino."
+  },
+  {
+    "symbol": "ɣ",
+    "category": "Variantes consonantais",
+    "name": "fricativa velar sonora",
+    "example": "carro",
+    "why": "Fricção velar sonora, possível em realizações contextuais."
+  },
+  {
+    "symbol": "χ",
+    "category": "Variantes consonantais",
+    "name": "fricativa uvular surda",
+    "example": "carro",
+    "why": "Fricção uvular surda."
+  },
+  {
+    "symbol": "ʀ",
+    "category": "Variantes consonantais",
+    "name": "vibrante uvular",
+    "example": "carro",
+    "why": "Vibração da úvula em uma realização rótica menos comum."
+  },
+  {
+    "symbol": "r",
+    "category": "Variantes consonantais",
+    "name": "vibrante alveolar",
+    "example": "carro",
+    "why": "Várias batidas apicais; não equivale ao tepe [ɾ]."
+  },
+  {
+    "symbol": "ɫ",
+    "category": "Variantes consonantais",
+    "name": "lateral alveolar velarizada",
+    "example": "mal",
+    "why": "Articulação lateral com retração dorsal adicional."
+  },
+  {
+    "symbol": "w",
+    "category": "Variantes consonantais",
+    "name": "aproximante labiovelar",
+    "example": "mau",
+    "why": "Semivogal [w] ou realização vocalizada de /l/ em coda."
+  },
+  {
+    "symbol": "j",
+    "category": "Variantes consonantais",
+    "name": "aproximante palatal",
+    "example": "pai",
+    "why": "Deslizamento palatal não silábico."
+  },
+  {
+    "symbol": "tʰ",
+    "category": "Variantes consonantais",
+    "name": "oclusiva dental/alveolar aspirada",
+    "example": "tia",
+    "why": "Aspiração após soltura; não é uma categoria fonêmica independente do PB."
+  },
+  {
+    "symbol": "d̥",
+    "category": "Variantes consonantais",
+    "name": "oclusiva com desvozeamento",
+    "example": "dado",
+    "why": "Redução da vibração laríngea, somente se audível/medida."
+  },
+  {
+    "symbol": "ʔ",
+    "category": "Variantes consonantais",
+    "name": "oclusiva glotal",
+    "example": "fala enfática",
+    "why": "Fechamento na glote; não é fonema lexical geral do PB."
+  },
+  {
+    "symbol": "β",
+    "category": "Variantes consonantais",
+    "name": "aproximante/fricativa bilabial sonora",
+    "example": "fala espontânea",
+    "why": "Possível lenição de /b/ em contextos específicos; não generalizar."
+  },
+  {
+    "symbol": "i",
+    "category": "Vogais orais e nasais",
+    "name": "vogal alta anterior oral",
+    "example": "vi",
+    "why": "Língua alta e anterior; lábios não arredondados."
+  },
+  {
+    "symbol": "e",
+    "category": "Vogais orais e nasais",
+    "name": "vogal média-alta anterior oral",
+    "example": "vê",
+    "why": "Língua anterior em posição média-alta."
+  },
+  {
+    "symbol": "ɛ",
+    "category": "Vogais orais e nasais",
+    "name": "vogal média-baixa anterior oral",
+    "example": "pé",
+    "why": "Mais abertura que [e]."
+  },
+  {
+    "symbol": "a",
+    "category": "Vogais orais e nasais",
+    "name": "vogal baixa central/anterior",
+    "example": "pá",
+    "why": "Grande abertura mandibular; língua baixa."
+  },
+  {
+    "symbol": "ɔ",
+    "category": "Vogais orais e nasais",
+    "name": "vogal média-baixa posterior arredondada",
+    "example": "pó",
+    "why": "Posterior e mais aberta que [o]."
+  },
+  {
+    "symbol": "o",
+    "category": "Vogais orais e nasais",
+    "name": "vogal média-alta posterior arredondada",
+    "example": "avô",
+    "why": "Posterior e arredondada, mais fechada que [ɔ]."
+  },
+  {
+    "symbol": "u",
+    "category": "Vogais orais e nasais",
+    "name": "vogal alta posterior arredondada",
+    "example": "tu",
+    "why": "Língua alta e posterior, lábios arredondados."
+  },
+  {
+    "symbol": "ɐ",
+    "category": "Vogais orais e nasais",
+    "name": "vogal central quase aberta",
+    "example": "casa",
+    "why": "Redução final comum do /a/."
+  },
+  {
+    "symbol": "ə",
+    "category": "Vogais orais e nasais",
+    "name": "vogal central média (possível redução)",
+    "example": "variação",
+    "why": "Schwa em transcrições específicas; não é fonema vocálico tônico de referência."
+  },
+  {
+    "symbol": "ɪ",
+    "category": "Vogais orais e nasais",
+    "name": "vogal quase alta anterior",
+    "example": "pronúncia átona",
+    "why": "Realização mais relaxada em transcrições estreitas."
+  },
+  {
+    "symbol": "ʊ",
+    "category": "Vogais orais e nasais",
+    "name": "vogal quase alta posterior",
+    "example": "pronúncia átona",
+    "why": "Realização posterior relaxada em transcrições estreitas."
+  },
+  {
+    "symbol": "ĩ",
+    "category": "Vogais orais e nasais",
+    "name": "vogal alta anterior nasalizada",
+    "example": "tinta",
+    "why": "Acoplamento nasal da vogal [i]."
+  },
+  {
+    "symbol": "ẽ",
+    "category": "Vogais orais e nasais",
+    "name": "vogal média anterior nasalizada",
+    "example": "dente",
+    "why": "Nasalização de [e]."
+  },
+  {
+    "symbol": "ɐ̃",
+    "category": "Vogais orais e nasais",
+    "name": "vogal central nasalizada",
+    "example": "canto",
+    "why": "Vogal central nasal; convenções [ã] também são usadas."
+  },
+  {
+    "symbol": "ã",
+    "category": "Vogais orais e nasais",
+    "name": "vogal baixa nasalizada",
+    "example": "canto",
+    "why": "Notação possível de nasalidade de vogal baixa, conforme qualidade percebida."
+  },
+  {
+    "symbol": "õ",
+    "category": "Vogais orais e nasais",
+    "name": "vogal média posterior nasalizada",
+    "example": "onda",
+    "why": "Nasalização posterior arredondada."
+  },
+  {
+    "symbol": "ũ",
+    "category": "Vogais orais e nasais",
+    "name": "vogal alta posterior nasalizada",
+    "example": "mundo",
+    "why": "Nasalização da vogal alta posterior."
+  },
+  {
+    "symbol": "ɛ̃",
+    "category": "Vogais orais e nasais",
+    "name": "vogal média-baixa anterior nasalizada",
+    "example": "contextual",
+    "why": "Possibilidade fonética em contextos específicos; não pressupor fonema independente."
+  },
+  {
+    "symbol": "ɔ̃",
+    "category": "Vogais orais e nasais",
+    "name": "vogal média-baixa posterior nasalizada",
+    "example": "contextual",
+    "why": "Possibilidade fonética ou transicional; requer observação."
+  },
+  {
+    "symbol": "aj",
+    "category": "Ditongos e sequências",
+    "name": "ditongo oral decrescente",
+    "example": "pai",
+    "why": "Núcleo [a] seguido do deslize [j]."
+  },
+  {
+    "symbol": "aw",
+    "category": "Ditongos e sequências",
+    "name": "ditongo oral decrescente",
+    "example": "pau",
+    "why": "Núcleo [a] seguido de [w]."
+  },
+  {
+    "symbol": "ɛj",
+    "category": "Ditongos e sequências",
+    "name": "ditongo oral decrescente",
+    "example": "papéis",
+    "why": "Deslize palatal após vogal anterior média-baixa."
+  },
+  {
+    "symbol": "ɛw",
+    "category": "Ditongos e sequências",
+    "name": "ditongo oral decrescente",
+    "example": "céu",
+    "why": "Deslize labiovelar após [ɛ]."
+  },
+  {
+    "symbol": "ej",
+    "category": "Ditongos e sequências",
+    "name": "ditongo oral decrescente",
+    "example": "rei",
+    "why": "Pode sofrer monotongação conforme variedade e contexto."
+  },
+  {
+    "symbol": "ew",
+    "category": "Ditongos e sequências",
+    "name": "ditongo oral decrescente",
+    "example": "meu",
+    "why": "Deslize labiovelar depois de [e]."
+  },
+  {
+    "symbol": "ɔj",
+    "category": "Ditongos e sequências",
+    "name": "ditongo oral decrescente",
+    "example": "herói",
+    "why": "Deslize palatal depois de vogal posterior aberta."
+  },
+  {
+    "symbol": "oj",
+    "category": "Ditongos e sequências",
+    "name": "ditongo oral decrescente",
+    "example": "boi",
+    "why": "Pode variar [oj] ~ [o] conforme palavra/variedade."
+  },
+  {
+    "symbol": "ow",
+    "category": "Ditongos e sequências",
+    "name": "ditongo oral decrescente",
+    "example": "sou",
+    "why": "Muito frequentemente monotongado [o]."
+  },
+  {
+    "symbol": "uj",
+    "category": "Ditongos e sequências",
+    "name": "ditongo oral decrescente",
+    "example": "fui",
+    "why": "Deslize palatal depois de [u]."
+  },
+  {
+    "symbol": "iw",
+    "category": "Ditongos e sequências",
+    "name": "ditongo oral decrescente",
+    "example": "viu",
+    "why": "Deslize labiovelar após [i]."
+  },
+  {
+    "symbol": "ɐ̃j̃",
+    "category": "Ditongos e sequências",
+    "name": "ditongo nasal decrescente",
+    "example": "mãe",
+    "why": "Nasalidade no núcleo e no deslize, conforme análise."
+  },
+  {
+    "symbol": "ɐ̃w̃",
+    "category": "Ditongos e sequências",
+    "name": "ditongo nasal decrescente",
+    "example": "mão",
+    "why": "Ditongo nasal com deslize arredondado."
+  },
+  {
+    "symbol": "õj̃",
+    "category": "Ditongos e sequências",
+    "name": "ditongo nasal decrescente",
+    "example": "põe",
+    "why": "Representação fonética com transição palatal nasalizada."
+  },
+  {
+    "symbol": "ẽj̃",
+    "category": "Ditongos e sequências",
+    "name": "ditongo nasal decrescente",
+    "example": "bem",
+    "why": "Uma possibilidade de representação do ditongo nasal final."
+  },
+  {
+    "symbol": "ũj̃",
+    "category": "Ditongos e sequências",
+    "name": "ditongo nasal decrescente",
+    "example": "muito",
+    "why": "Realização lexical dependente de variedade e transcrição."
+  },
+  {
+    "symbol": "wa",
+    "category": "Ditongos e sequências",
+    "name": "ditongo/sequência crescente",
+    "example": "quase",
+    "why": "[w] antecede o núcleo; análise silábica controversa."
+  },
+  {
+    "symbol": "ja",
+    "category": "Ditongos e sequências",
+    "name": "sequência crescente",
+    "example": "série",
+    "why": "Pode alternar com hiato e variar em qualidade vocálica."
+  },
+  {
+    "symbol": "we",
+    "category": "Ditongos e sequências",
+    "name": "sequência crescente",
+    "example": "frequente",
+    "why": "Deslize labiovelar antes de [e]."
+  },
+  {
+    "symbol": "wi",
+    "category": "Ditongos e sequências",
+    "name": "sequência crescente",
+    "example": "linguiça",
+    "why": "Deslize labiovelar antes de [i]."
+  },
+  {
+    "symbol": "jɛ",
+    "category": "Ditongos e sequências",
+    "name": "sequência crescente",
+    "example": "história (variante)",
+    "why": "Segmentação/qualidade dependem de variedade."
+  },
+  {
+    "symbol": "jɐ",
+    "category": "Ditongos e sequências",
+    "name": "sequência crescente",
+    "example": "família (variante)",
+    "why": "Alternância com hiato, dependendo da análise."
+  },
+  {
+    "symbol": "waj",
+    "category": "Tritongos tradicionais",
+    "name": "tritongo oral tradicional",
+    "example": "Paraguai",
+    "why": "[w] + núcleo [a] + [j]; algumas análises tratam [kw]/[ɡw] como onset complexo."
+  },
+  {
+    "symbol": "waw",
+    "category": "Tritongos tradicionais",
+    "name": "tritongo oral tradicional",
+    "example": "qual",
+    "why": "[w] + núcleo [a] + [w] na leitura vocalizada de L."
+  },
+  {
+    "symbol": "wɐ̃w̃",
+    "category": "Tritongos tradicionais",
+    "name": "tritongo nasal tradicional",
+    "example": "saguão",
+    "why": "Nasalização e duas semivogais; estrutura controversa."
+  }
+]

@@ -1,0 +1,832 @@
+{
+  "cons": [
+    {
+      "ipa": "p",
+      "word": "pato",
+      "detail": "Oclusiva bilabial surda",
+      "group": "Oclusivas",
+      "sample": "[ˈpa.tu]"
+    },
+    {
+      "ipa": "b",
+      "word": "bala",
+      "detail": "Oclusiva bilabial sonora",
+      "group": "Oclusivas",
+      "sample": "[ˈba.lɐ]"
+    },
+    {
+      "ipa": "t",
+      "word": "teto",
+      "detail": "Oclusiva dentoalveolar surda",
+      "group": "Oclusivas",
+      "sample": "[ˈtɛ.tu]"
+    },
+    {
+      "ipa": "d",
+      "word": "dado",
+      "detail": "Oclusiva dentoalveolar sonora",
+      "group": "Oclusivas",
+      "sample": "[ˈda.du]"
+    },
+    {
+      "ipa": "k",
+      "word": "casa",
+      "detail": "Oclusiva velar surda",
+      "group": "Oclusivas",
+      "sample": "[ˈka.zɐ]"
+    },
+    {
+      "ipa": "ɡ",
+      "word": "gato",
+      "detail": "Oclusiva velar sonora",
+      "group": "Oclusivas",
+      "sample": "[ˈɡa.tu]"
+    },
+    {
+      "ipa": "f",
+      "word": "faca",
+      "detail": "Fricativa labiodental surda",
+      "group": "Fricativas",
+      "sample": "[ˈfa.kɐ]"
+    },
+    {
+      "ipa": "v",
+      "word": "vaca",
+      "detail": "Fricativa labiodental sonora",
+      "group": "Fricativas",
+      "sample": "[ˈva.kɐ]"
+    },
+    {
+      "ipa": "s",
+      "word": "sapo",
+      "detail": "Fricativa alveolar surda",
+      "group": "Fricativas",
+      "sample": "[ˈsa.pu]"
+    },
+    {
+      "ipa": "z",
+      "word": "zebra",
+      "detail": "Fricativa alveolar sonora",
+      "group": "Fricativas",
+      "sample": "[ˈzɛ.bɾɐ]"
+    },
+    {
+      "ipa": "ʃ",
+      "word": "chá",
+      "detail": "Fricativa pós-alveolar surda",
+      "group": "Fricativas",
+      "sample": "[ʃa]"
+    },
+    {
+      "ipa": "ʒ",
+      "word": "jato",
+      "detail": "Fricativa pós-alveolar sonora",
+      "group": "Fricativas",
+      "sample": "[ˈʒa.tu]"
+    },
+    {
+      "ipa": "m",
+      "word": "mala",
+      "detail": "Nasal bilabial sonora",
+      "group": "Nasais",
+      "sample": "[ˈma.lɐ]"
+    },
+    {
+      "ipa": "n",
+      "word": "nada",
+      "detail": "Nasal alveolar sonora",
+      "group": "Nasais",
+      "sample": "[ˈna.dɐ]"
+    },
+    {
+      "ipa": "ɲ",
+      "word": "ninho",
+      "detail": "Nasal palatal sonora",
+      "group": "Nasais",
+      "sample": "[ˈnĩ.ɲu]"
+    },
+    {
+      "ipa": "l",
+      "word": "lata",
+      "detail": "Lateral alveolar sonora",
+      "group": "Laterais",
+      "sample": "[ˈla.tɐ]"
+    },
+    {
+      "ipa": "ʎ",
+      "word": "palha",
+      "detail": "Lateral palatal sonora",
+      "group": "Laterais",
+      "sample": "[ˈpa.ʎɐ]"
+    },
+    {
+      "ipa": "ɾ",
+      "word": "caro",
+      "detail": "Tepe alveolar; R fraco",
+      "group": "Róticos",
+      "sample": "[ˈka.ɾu]"
+    },
+    {
+      "ipa": "ʁ",
+      "word": "carro",
+      "detail": "R forte: símbolo de referência; realização variável",
+      "group": "Róticos",
+      "sample": "[ˈka.hu] (uma variante)"
+    }
+  ],
+  "vowels": [
+    {
+      "ipa": "i",
+      "word": "vi",
+      "detail": "Alta anterior não arredondada",
+      "sample": "[vi]"
+    },
+    {
+      "ipa": "e",
+      "word": "vê",
+      "detail": "Média-alta anterior não arredondada",
+      "sample": "[ve]"
+    },
+    {
+      "ipa": "ɛ",
+      "word": "pé",
+      "detail": "Média-baixa anterior não arredondada",
+      "sample": "[pɛ]"
+    },
+    {
+      "ipa": "a",
+      "word": "pá",
+      "detail": "Baixa central não arredondada",
+      "sample": "[pa]"
+    },
+    {
+      "ipa": "ɔ",
+      "word": "pó",
+      "detail": "Média-baixa posterior arredondada",
+      "sample": "[pɔ]"
+    },
+    {
+      "ipa": "o",
+      "word": "avô",
+      "detail": "Média-alta posterior arredondada",
+      "sample": "[aˈvo]"
+    },
+    {
+      "ipa": "u",
+      "word": "tu",
+      "detail": "Alta posterior arredondada",
+      "sample": "[tu]"
+    }
+  ],
+  "glides": [
+    {
+      "ipa": "j",
+      "word": "pai",
+      "detail": "Semivogal palatal (ditongo decrescente)",
+      "sample": "[paj]"
+    },
+    {
+      "ipa": "w",
+      "word": "mau",
+      "detail": "Semivogal labiovelar (ditongo decrescente)",
+      "sample": "[maw]"
+    },
+    {
+      "ipa": "w",
+      "word": "quase",
+      "detail": "Semivogal labiovelar (sequência crescente)",
+      "sample": "[ˈkwa.zi]"
+    }
+  ],
+  "extras": [
+    {
+      "ipa": "ĩ",
+      "word": "tinta",
+      "detail": "Vogal alta anterior nasalizada",
+      "sample": "[ˈtĩ.tɐ]"
+    },
+    {
+      "ipa": "ẽ",
+      "word": "dente",
+      "detail": "Vogal média-alta anterior nasalizada",
+      "sample": "[ˈdẽ.t͡ʃi] (em variedade palatalizante)"
+    },
+    {
+      "ipa": "ɐ̃",
+      "word": "canto",
+      "detail": "Vogal central nasalizada (uma convenção de transcrição)",
+      "sample": "[ˈkɐ̃.tu]"
+    },
+    {
+      "ipa": "õ",
+      "word": "onda",
+      "detail": "Vogal posterior nasalizada",
+      "sample": "[ˈõ.dɐ]"
+    },
+    {
+      "ipa": "ũ",
+      "word": "mundo",
+      "detail": "Vogal alta posterior nasalizada",
+      "sample": "[ˈmũ.du]"
+    },
+    {
+      "ipa": "ɐ",
+      "word": "casa",
+      "detail": "Realização átona final frequente de /a/",
+      "sample": "[ˈka.zɐ]"
+    },
+    {
+      "ipa": "i",
+      "word": "pele",
+      "detail": "Realização átona final frequente de grafia ⟨e⟩",
+      "sample": "[ˈpɛ.li]"
+    },
+    {
+      "ipa": "u",
+      "word": "bolo",
+      "detail": "Realização átona final frequente de grafia ⟨o⟩",
+      "sample": "[ˈbo.lu]"
+    }
+  ],
+  "allophones": [
+    {
+      "symbol": "t͡ʃ",
+      "phoneme": "/t/",
+      "word": "tia",
+      "ipa": "[ˈt͡ʃi.ɐ]",
+      "process": "Palatalização",
+      "context": "Antes de [i] em muitas variedades; não universal.",
+      "contrast": "[ˈti.ɐ] também ocorre."
+    },
+    {
+      "symbol": "d͡ʒ",
+      "phoneme": "/d/",
+      "word": "dia",
+      "ipa": "[ˈd͡ʒi.ɐ]",
+      "process": "Palatalização",
+      "context": "Antes de [i] em muitas variedades; não universal.",
+      "contrast": "[ˈdi.ɐ] também ocorre."
+    },
+    {
+      "symbol": "w",
+      "phoneme": "/l/",
+      "word": "alto",
+      "ipa": "[ˈaw.tu]",
+      "process": "Vocalização da lateral",
+      "context": "/l/ em coda silábica torna-se [w] em grande parte do Brasil.",
+      "contrast": "Pode haver [ɫ] ou outras variantes em certas variedades."
+    },
+    {
+      "symbol": "ɫ",
+      "phoneme": "/l/",
+      "word": "mal",
+      "ipa": "[maɫ]",
+      "process": "Lateral velarizada",
+      "context": "Realização conservada em alguns falares e gerações; não predominante.",
+      "contrast": "[maw] é muito frequente."
+    },
+    {
+      "symbol": "ʃ",
+      "phoneme": "/S/ ou /s/",
+      "word": "pasta",
+      "ipa": "[ˈpaʃ.tɐ]",
+      "process": "Sibilantes em coda",
+      "context": "Coda antes de consoante surda em variedade palatalizante.",
+      "contrast": "[ˈpas.tɐ] em variedade alveolar."
+    },
+    {
+      "symbol": "s",
+      "phoneme": "/S/ ou /s/",
+      "word": "pasta",
+      "ipa": "[ˈpas.tɐ]",
+      "process": "Sibilantes em coda",
+      "context": "Coda alveolar antes de consoante surda.",
+      "contrast": "[ˈpaʃ.tɐ] em variedades palatalizantes."
+    },
+    {
+      "symbol": "ʒ",
+      "phoneme": "/S/ ou /s/",
+      "word": "mesmo",
+      "ipa": "[ˈmeʒ.mu]",
+      "process": "Sibilantes em coda",
+      "context": "Sonorização + pós-alveolarização diante de /m/.",
+      "contrast": "[ˈmez.mu] na realização alveolar."
+    },
+    {
+      "symbol": "z",
+      "phoneme": "/S/ ou /s/",
+      "word": "mesmo",
+      "ipa": "[ˈmez.mu]",
+      "process": "Sibilantes em coda",
+      "context": "Sonorização da sibilante antes de /m/, conservando articulação alveolar.",
+      "contrast": "[ˈmeʒ.mu] na realização pós-alveolar."
+    },
+    {
+      "symbol": "ɾ",
+      "phoneme": "/R/ em coda",
+      "word": "porta",
+      "ipa": "[ˈpɔɾ.tɐ]",
+      "process": "Róticos em coda",
+      "context": "Tepe alveolar em certas variedades.",
+      "contrast": "Em outras, retroflexo, fricativo ou aspirado."
+    },
+    {
+      "symbol": "ɻ",
+      "phoneme": "/R/ em coda",
+      "word": "porta",
+      "ipa": "[ˈpɔɻ.tɐ]",
+      "process": "Róticos em coda",
+      "context": "Aproximante retroflexa; associada a variedades do interior.",
+      "contrast": "Pode ser transcrita [ɹ̠] conforme realização e autor."
+    },
+    {
+      "symbol": "h",
+      "phoneme": "/R/ em coda",
+      "word": "porta",
+      "ipa": "[ˈpɔh.tɐ]",
+      "process": "Róticos em coda",
+      "context": "Fricativa glotal surda, em variedades com R fricativo.",
+      "contrast": "A realização depende do falante, ambiente e variedade."
+    },
+    {
+      "symbol": "h",
+      "phoneme": "R forte",
+      "word": "carro",
+      "ipa": "[ˈka.hu]",
+      "process": "R forte no ataque",
+      "context": "Uma realização glotal de R forte.",
+      "contrast": "Há também variantes uvulares e velares."
+    },
+    {
+      "symbol": "x",
+      "phoneme": "R forte",
+      "word": "carro",
+      "ipa": "[ˈka.xu]",
+      "process": "R forte no ataque",
+      "context": "Fricativa velar surda em uma das análises fonéticas.",
+      "contrast": "Não constitui um fonema extra no inventário de referência."
+    },
+    {
+      "symbol": "χ",
+      "phoneme": "R forte",
+      "word": "carro",
+      "ipa": "[ˈka.χu]",
+      "process": "R forte no ataque",
+      "context": "Fricativa uvular surda.",
+      "contrast": "Compare com [ʁ], fricativa uvular sonora."
+    },
+    {
+      "symbol": "ʁ",
+      "phoneme": "R forte",
+      "word": "carro",
+      "ipa": "[ˈka.ʁu]",
+      "process": "R forte no ataque",
+      "context": "Fricativa uvular sonora; símbolo usado como referência fonológica em parte da literatura.",
+      "contrast": "Não deve ser tomada como a pronúncia de todo o Brasil."
+    },
+    {
+      "symbol": "ɐ",
+      "phoneme": "/a/",
+      "word": "casa",
+      "ipa": "[ˈka.zɐ]",
+      "process": "Redução vocálica",
+      "context": "Postônica final centralizada.",
+      "contrast": "[a] também pode ocorrer em diferentes estilos ou variedades."
+    },
+    {
+      "symbol": "i",
+      "phoneme": "/e/ átono",
+      "word": "pele",
+      "ipa": "[ˈpɛ.li]",
+      "process": "Redução vocálica",
+      "context": "Alçamento de ⟨e⟩ postônico final.",
+      "contrast": "Convenções fonêmicas para a posição neutralizada variam."
+    },
+    {
+      "symbol": "u",
+      "phoneme": "/o/ átono",
+      "word": "bolo",
+      "ipa": "[ˈbo.lu]",
+      "process": "Redução vocálica",
+      "context": "Alçamento de ⟨o⟩ postônico final.",
+      "contrast": "Realização comum, mas não invariável."
+    },
+    {
+      "symbol": "i",
+      "phoneme": "/e/ pretônico",
+      "word": "menino",
+      "ipa": "[miˈni.nu]",
+      "process": "Alçamento pretônico",
+      "context": "/e/ pretônico pode realizar-se [i] em diversos contextos.",
+      "contrast": "[meˈni.nu] também é possível."
+    },
+    {
+      "symbol": "u",
+      "phoneme": "/o/ pretônico",
+      "word": "bonito",
+      "ipa": "[buˈni.tu]",
+      "process": "Alçamento pretônico",
+      "context": "/o/ pretônico pode elevar-se a [u].",
+      "contrast": "[boˈni.tu] também é possível."
+    },
+    {
+      "symbol": "ɛ",
+      "phoneme": "/e/ pretônico",
+      "word": "peteca",
+      "ipa": "[pɛˈtɛ.kɐ]",
+      "process": "Abertura pretônica",
+      "context": "Vogal pretônica aberta em variedades do Norte/Nordeste; exemplo possível.",
+      "contrast": "[peˈtɛ.kɐ] em outras variedades."
+    },
+    {
+      "symbol": "ɔ",
+      "phoneme": "/o/ pretônico",
+      "word": "colégio",
+      "ipa": "[kɔˈlɛ.ʒju]",
+      "process": "Abertura pretônica",
+      "context": "Vogal pretônica aberta em variedades do Norte/Nordeste; exemplo possível.",
+      "contrast": "[koˈlɛ.ʒju] em outras variedades."
+    },
+    {
+      "symbol": "ĩ",
+      "phoneme": "/VN/ ou vogal nasal",
+      "word": "tinta",
+      "ipa": "[ˈtĩ.tɐ]",
+      "process": "Nasalização",
+      "context": "Ressonância nasal na vogal; representação fonológica é debatida.",
+      "contrast": "A notação [ĩ] representa um som, não resolve sozinha o estatuto fonêmico."
+    },
+    {
+      "symbol": "ɐ̃",
+      "phoneme": "/VN/ ou vogal nasal",
+      "word": "canto",
+      "ipa": "[ˈkɐ̃.tu]",
+      "process": "Nasalização",
+      "context": "Vogal nasalizada diante de consoante nasal subjacente.",
+      "contrast": "Também se usa [ã], conforme sistema de transcrição."
+    },
+    {
+      "symbol": "j̃",
+      "phoneme": "Ditongo nasal",
+      "word": "mãe",
+      "ipa": "[mɐ̃j̃]",
+      "process": "Semivogal nasalizada",
+      "context": "Deslizamento palatal nasalizado em ditongo nasal.",
+      "contrast": "Análises fonológicas diferem quanto à estrutura do ditongo."
+    },
+    {
+      "symbol": "w̃",
+      "phoneme": "Ditongo nasal",
+      "word": "mão",
+      "ipa": "[mɐ̃w̃]",
+      "process": "Semivogal nasalizada",
+      "context": "Deslizamento labiovelar nasalizado em ditongo nasal.",
+      "contrast": "Há diferentes análises segmentais e silábicas."
+    },
+    {
+      "symbol": "j",
+      "phoneme": "/i/ não silábico ou /j/",
+      "word": "pai",
+      "ipa": "[paj]",
+      "process": "Ditongação",
+      "context": "Elemento não silábico do ditongo oral decrescente.",
+      "contrast": "O estatuto fonêmico da semivogal depende da análise."
+    },
+    {
+      "symbol": "w",
+      "phoneme": "/u/ não silábico ou /w/",
+      "word": "mau",
+      "ipa": "[maw]",
+      "process": "Ditongação",
+      "context": "Elemento não silábico posterior arredondado.",
+      "contrast": "[u̯] é outra representação fonética compatível."
+    },
+    {
+      "symbol": "j",
+      "phoneme": "/ʎ/ (em certas análises)",
+      "word": "palha",
+      "ipa": "[ˈpa.jɐ]",
+      "process": "Iotização / despalatalização",
+      "context": "Realização coloquial ou regional em algumas variedades.",
+      "contrast": "[ˈpa.ʎɐ] é uma realização palatal lateral."
+    }
+  ],
+  "transcriptions": [
+    {
+      "word": "pato",
+      "broad": "/ˈpa.to/",
+      "narrow": "[ˈpa.tu]",
+      "label": "Alçamento postônico",
+      "comment": "O acento primário recai na primeira sílaba; a vogal final grafada ⟨o⟩ é realizada [u] em muitas variedades. A barra descreve uma análise ampla, os colchetes uma pronúncia possível.",
+      "alternates": "[ˈpa.tʊ] com vogal final mais relaxada, conforme variedade e grau de detalhe."
+    },
+    {
+      "word": "pé",
+      "broad": "/pɛ/",
+      "narrow": "[pɛ]",
+      "label": "Vogal média-baixa",
+      "comment": "A vogal tônica /ɛ/ é anterior e média-baixa. No monossílabo tônico, a marca ˈ pode ser omitida sem ambiguidade."
+    },
+    {
+      "word": "vê",
+      "broad": "/ve/",
+      "narrow": "[ve]",
+      "label": "Contraste de abertura",
+      "comment": "/e/ é média-alta anterior. Contrasta fonologicamente com /ɛ/ em palavras de outros paradigmas lexicais, como vê × pé."
+    },
+    {
+      "word": "pó",
+      "broad": "/pɔ/",
+      "narrow": "[pɔ]",
+      "label": "Posterior aberta",
+      "comment": "/ɔ/ é posterior, arredondada e média-baixa. A escrita ⟨ó⟩ indica a vogal tônica aberta nesse exemplo."
+    },
+    {
+      "word": "avô",
+      "broad": "/aˈvo/",
+      "narrow": "[aˈvo]",
+      "label": "Contraste mínimo lexical",
+      "comment": "O segundo elemento do par avô × avó é /o/ × /ɔ/. A tonicidade é marcada por ˈ antes da sílaba tônica."
+    },
+    {
+      "word": "avó",
+      "broad": "/aˈvɔ/",
+      "narrow": "[aˈvɔ]",
+      "label": "Contraste mínimo lexical",
+      "comment": "A troca de /o/ por /ɔ/ distingue avô de avó; esses fonemas não são meros alofones no contexto tônico."
+    },
+    {
+      "word": "casa",
+      "broad": "/ˈka.za/",
+      "narrow": "[ˈka.zɐ]",
+      "label": "Transcrição ampla × estreita",
+      "comment": "A vogal final pode centralizar-se para [ɐ]. A letra ⟨s⟩ intervocálica corresponde aqui a [z].",
+      "alternates": "[ˈka.za] também é compatível com certas variedades ou estilos."
+    },
+    {
+      "word": "chave",
+      "broad": "/ˈʃa.ve/",
+      "narrow": "[ˈʃa.vi]",
+      "label": "Dígrafo e vogal átona",
+      "comment": "⟨ch⟩ representa [ʃ], um único segmento fricativo pós-alveolar. O ⟨e⟩ final frequentemente se realiza [i]."
+    },
+    {
+      "word": "caro",
+      "broad": "/ˈka.ɾo/",
+      "narrow": "[ˈka.ɾu]",
+      "label": "R fraco",
+      "comment": "Em contexto intervocálico, o R fraco é frequentemente o tepe alveolar [ɾ]. Contrasta com R forte em caro × carro."
+    },
+    {
+      "word": "carro",
+      "broad": "/ˈka.ʁo/",
+      "narrow": "[ˈka.hu]",
+      "label": "R forte variável",
+      "comment": "/ʁ/ é aqui um símbolo de referência para R forte. Os colchetes registram uma realização glotal possível; não são a pronúncia única no Brasil.",
+      "alternates": "[ˈka.xu], [ˈka.χu] e [ˈka.ʁu], entre outras."
+    },
+    {
+      "word": "tia",
+      "broad": "/ˈti.a/",
+      "narrow": "[ˈt͡ʃi.ɐ]",
+      "label": "Palatalização de /t/",
+      "comment": "A sequência /t/ + [i] pode realizar-se como africada [t͡ʃ]. O vínculo ͡ indica uma única articulação africada.",
+      "alternates": "[ˈti.ɐ] em variedade não palatalizante."
+    },
+    {
+      "word": "dia",
+      "broad": "/ˈdi.a/",
+      "narrow": "[ˈd͡ʒi.ɐ]",
+      "label": "Palatalização de /d/",
+      "comment": "A sequência /d/ + [i] pode realizar-se como [d͡ʒ], africada sonora, em muitas variedades.",
+      "alternates": "[ˈdi.ɐ] em variedade não palatalizante."
+    },
+    {
+      "word": "pasta",
+      "broad": "/ˈpas.ta/",
+      "narrow": "[ˈpaʃ.tɐ]",
+      "label": "Sibilante em coda",
+      "comment": "A sibilante /s/ em coda torna-se [ʃ] em variedades com pós-alveolarização de S diante de consoante surda.",
+      "alternates": "[ˈpas.tɐ] em variedades alveolares."
+    },
+    {
+      "word": "mesmo",
+      "broad": "/ˈmes.mo/",
+      "narrow": "[ˈmeʒ.mu]",
+      "label": "Assimilação de sonoridade",
+      "comment": "A sibilante em coda assimila sonoridade diante de /m/; pode ser pós-alveolar [ʒ] ou alveolar [z].",
+      "alternates": "[ˈmez.mu]."
+    },
+    {
+      "word": "alto",
+      "broad": "/ˈal.to/",
+      "narrow": "[ˈaw.tu]",
+      "label": "Vocalização de /l/",
+      "comment": "/l/ na coda pode realizar-se como [w], uma aproximação labiovelar, sem aparecer como fonema /w/ independente.",
+      "alternates": "[ˈaɫ.to] em certas variedades com lateral velarizada."
+    },
+    {
+      "word": "porta",
+      "broad": "/ˈpɔɾ.ta/",
+      "narrow": "[ˈpɔɻ.tɐ]",
+      "label": "R retroflexo",
+      "comment": "A realização [ɻ] é uma aproximante retroflexa, documentada em variedades do interior. Não é a única realização de R em coda.",
+      "alternates": "[ˈpɔɾ.tɐ], [ˈpɔh.tɐ], dentre outras."
+    },
+    {
+      "word": "menino",
+      "broad": "/meˈni.no/",
+      "narrow": "[miˈni.nu]",
+      "label": "Alçamento pretônico",
+      "comment": "A primeira vogal pode elevar-se de /e/ a [i]; a vogal final frequentemente se realiza [u].",
+      "alternates": "[meˈni.nu] sem alçamento pretônico."
+    },
+    {
+      "word": "peteca",
+      "broad": "/peˈtɛ.ka/",
+      "narrow": "[pɛˈtɛ.kɐ]",
+      "label": "Abertura pretônica",
+      "comment": "O /e/ da sílaba pretônica pode ser realizado [ɛ] em variedades de parte do Norte e Nordeste.",
+      "alternates": "[peˈtɛ.kɐ] em outras variedades."
+    },
+    {
+      "word": "canto",
+      "broad": "/ˈkan.to/",
+      "narrow": "[ˈkɐ̃.tu]",
+      "label": "Nasalidade vocálica",
+      "comment": "O til ̃ indica nasalização da vogal. A representação fonêmica pode usar /VN/ ou vogal nasal, conforme quadro teórico.",
+      "alternates": "[ˈkã.tu] é outra convenção de qualidade vocálica."
+    },
+    {
+      "word": "cama",
+      "broad": "/ˈka.ma/",
+      "narrow": "[ˈkɐ̃.mɐ]",
+      "label": "Nasalização contextual",
+      "comment": "É comum nasalizar a vogal antes de uma nasal no início da sílaba seguinte; isso não implica automaticamente contraste fonêmico de nasalidade naquela posição.",
+      "alternates": "A intensidade de nasalização varia por falante e contexto."
+    },
+    {
+      "word": "mãe",
+      "broad": "/mɐ̃j̃/",
+      "narrow": "[mɐ̃j̃]",
+      "label": "Ditongo nasal",
+      "comment": "O til sobre [ɐ̃] e [j̃] indica nasalização. Representações fonológicas alternativas do ditongo nasal também são usadas."
+    },
+    {
+      "word": "mão",
+      "broad": "/mɐ̃w̃/",
+      "narrow": "[mɐ̃w̃]",
+      "label": "Ditongo nasal",
+      "comment": "O segundo elemento [w̃] é labiovelar não silábico e nasalizado. Distingue-se de [j̃], que é palatal."
+    },
+    {
+      "word": "pai",
+      "broad": "/paj/",
+      "narrow": "[paj]",
+      "label": "Ditongo oral decrescente",
+      "comment": "[j] é uma aproximante palatal não silábica. Certas teorias representam a sequência fonologicamente como vogal + /i/."
+    },
+    {
+      "word": "mau",
+      "broad": "/maw/",
+      "narrow": "[maw]",
+      "label": "Ditongo oral decrescente",
+      "comment": "[w] é uma aproximante labiovelar não silábica. Também é possível escrever [u̯] na transcrição fonética."
+    },
+    {
+      "word": "quase",
+      "broad": "/ˈkwa.ze/",
+      "narrow": "[ˈkwa.zi]",
+      "label": "Semivogal pré-vocálica",
+      "comment": "[w] aparece antes do núcleo vocálico. A análise silábica e a representação fonológica de sequências crescentes variam entre abordagens."
+    },
+    {
+      "word": "palha",
+      "broad": "/ˈpa.ʎa/",
+      "narrow": "[ˈpa.ʎɐ]",
+      "label": "Lateral palatal",
+      "comment": "[ʎ] é uma lateral palatal sonora, cuja realização pode apresentar variação regional e estilística.",
+      "alternates": "[ˈpa.ljɐ] ou [ˈpa.jɐ] em algumas realizações."
+    },
+    {
+      "word": "ninho",
+      "broad": "/ˈni.ɲo/",
+      "narrow": "[ˈnĩ.ɲu]",
+      "label": "Nasal palatal",
+      "comment": "[ɲ] é a nasal palatal. A vogal tônica precedente pode ser nasalizada por coarticulação.",
+      "alternates": "O grau de nasalização da vogal é variável."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qual transcrição representa um segmento africado pós-alveolar surdo?",
+      "opts": [
+        "[t͡ʃ]",
+        "[ɾ]",
+        "[ʁ]",
+        "[ʎ]"
+      ],
+      "ans": 0,
+      "why": "[t͡ʃ] combina fechamento [t] com fricção [ʃ] numa africada."
+    },
+    {
+      "question": "Qual símbolo é normalmente usado para a semivogal em pai?",
+      "opts": [
+        "[w]",
+        "[j]",
+        "[ɲ]",
+        "[ʒ]"
+      ],
+      "ans": 1,
+      "why": "[j] representa a aproximante palatal não silábica de [paj]."
+    },
+    {
+      "question": "Em uma variedade com S chiado, qual transcrição é possível para pasta?",
+      "opts": [
+        "[ˈpas.tɐ]",
+        "[ˈpaz.tɐ]",
+        "[ˈpaʃ.tɐ]",
+        "[ˈpaʒ.tɐ]"
+      ],
+      "ans": 2,
+      "why": "Em variedades palatalizantes de S, a sibilante antes de [t] pode ser [ʃ]."
+    },
+    {
+      "question": "Qual diacrítico IPA indica nasalização?",
+      "opts": [
+        "ˈ",
+        "͡",
+        "ˌ",
+        "◌̃"
+      ],
+      "ans": 3,
+      "why": "O til combinado ̃ sobreposto à vogal representa nasalização; por exemplo [ɐ̃]."
+    },
+    {
+      "question": "Qual forma marca a vogal tônica média-baixa anterior de pé?",
+      "opts": [
+        "[pɛ]",
+        "[pe]",
+        "[pɔ]",
+        "[po]"
+      ],
+      "ans": 0,
+      "why": "[ɛ] é a vogal anterior média-baixa tônica presente em pé."
+    },
+    {
+      "question": "Qual realização de /l/ em coda é muito comum na palavra alto no Brasil?",
+      "opts": [
+        "[ʎ]",
+        "[w]",
+        "[j]",
+        "[ɲ]"
+      ],
+      "ans": 1,
+      "why": "[w] é resultado frequente da vocalização de /l/ em coda."
+    },
+    {
+      "question": "Qual símbolo corresponde a uma aproximante retroflexa possível em porta?",
+      "opts": [
+        "[ʃ]",
+        "[ʁ]",
+        "[ɻ]",
+        "[ɾ]"
+      ],
+      "ans": 2,
+      "why": "[ɻ] denota aproximante retroflexa, distinta do tepe alveolar [ɾ]."
+    },
+    {
+      "question": "Qual notação delimita uma transcrição fonética de realização concreta?",
+      "opts": [
+        "/ /",
+        "⟨ ⟩",
+        "{ }",
+        "[ ]"
+      ],
+      "ans": 3,
+      "why": "Colchetes [ ] indicam transcrição fonética; barras / / indicam análise fonológica."
+    },
+    {
+      "question": "Qual par contém vogais médias posteriores distintas em posição tônica?",
+      "opts": [
+        "avô × avó",
+        "pai × mau",
+        "dia × tia",
+        "pato × gato"
+      ],
+      "ans": 0,
+      "why": "Avô /o/ e avó /ɔ/ opõem duas qualidades vocálicas tônicas posteriores."
+    },
+    {
+      "question": "O que mostra /ˈka.ɾo/ → [ˈka.ɾu]?",
+      "opts": [
+        "Nasalização obrigatória",
+        "Alçamento de vogal final",
+        "Palatalização de /ɾ/",
+        "Criação de duas sílabas a mais"
+      ],
+      "ans": 1,
+      "why": "A vogal postônica final grafada ⟨o⟩ é realizada [u]."
+    }
+  ]
+}
